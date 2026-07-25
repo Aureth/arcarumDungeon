@@ -1,0 +1,225 @@
+/* 地图 SVG 样式：panel / preview 共用，改这里即可 */
+
+:root {
+  --edge: #4b5c70;
+  --edge-miasma: #84cc16;
+  --miasma: #a3e635;
+  --current: #fbbf24;
+}
+
+.arcarum-map-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+}
+
+.arcarum-map-root.is-panning {
+  cursor: grabbing;
+}
+
+.arcarum-map-viewport {
+  width: 100%;
+  height: 100%;
+}
+
+.arcarum-map-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  /* 避免浏览器把整图栅格化后再缩放导致发糊 */
+  shape-rendering: geometricPrecision;
+}
+
+.map-zoom-controls {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid rgba(44, 56, 71, 0.9);
+  border-radius: 10px;
+  background: rgba(15, 20, 25, 0.88);
+  backdrop-filter: blur(6px);
+}
+
+.map-zoom-btn {
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #5a4a2e;
+  border-radius: 7px;
+  background: linear-gradient(180deg, #3a3224, #2a241c);
+  color: #c9a45c;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.map-zoom-btn:hover {
+  filter: brightness(1.1);
+}
+
+.map-zoom-label {
+  min-width: 3.2em;
+  padding: 0 4px;
+  color: #8b9bb0;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.arcarum-map-svg .map-bg {
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+.map-edge {
+  stroke: var(--edge);
+  stroke-width: 7;
+  stroke-linecap: round;
+  opacity: 0.95;
+}
+
+.map-edge.miasma {
+  stroke: var(--edge-miasma);
+  stroke-width: 8;
+  opacity: 0.9;
+  stroke-dasharray: 12 8;
+}
+
+.map-node {
+  cursor: pointer;
+}
+
+.map-node .node-hit {
+  fill: transparent;
+  stroke: transparent;
+  pointer-events: all;
+}
+
+.map-node .node-base,
+.map-node .node-event,
+.map-node .node-body {
+  pointer-events: none;
+}
+
+.map-node:hover .node-hit {
+  stroke: rgba(251, 191, 36, 0.55);
+  stroke-width: 5;
+  fill: rgba(251, 191, 36, 0.08);
+}
+
+.map-node:hover .node-base,
+.map-node:hover .node-event {
+  filter: brightness(1.12);
+}
+
+.map-node .node-body {
+  stroke: rgba(255, 255, 255, 0.2);
+  stroke-width: 2;
+}
+
+.map-node .node-miasma-ring {
+  stroke: var(--miasma);
+  stroke-width: 3;
+  opacity: 0.85;
+}
+
+.map-current-marker .piece-glow {
+  opacity: 0.9;
+}
+
+/* 侧栏筛选高亮：未命中节点压暗 */
+.arcarum-map-svg.is-filtering .map-edge {
+  opacity: 0.2;
+}
+
+.arcarum-map-svg.is-filtering .map-node,
+.arcarum-map-svg.is-filtering .map-current-marker {
+  opacity: 0.22;
+}
+
+.arcarum-map-svg.is-filtering .map-node.is-highlighted,
+.arcarum-map-svg.is-filtering .map-current-marker.is-highlighted {
+  opacity: 1;
+  filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.9));
+}
+
+/* 手动规划路线 */
+.arcarum-map-svg.is-routing .map-edge {
+  opacity: 0.18;
+}
+
+.arcarum-map-svg.is-routing .map-edge.is-on-route {
+  opacity: 0.35;
+}
+
+.arcarum-map-svg.is-routing .map-edge.is-route-candidate {
+  stroke: #34d399;
+  stroke-width: 10;
+  opacity: 0.95;
+  stroke-dasharray: 14 10;
+}
+
+.arcarum-map-svg.is-routing .map-node {
+  opacity: 0.22;
+}
+
+.arcarum-map-svg.is-routing .map-node.is-on-route {
+  opacity: 1;
+  filter: drop-shadow(0 0 7px rgba(56, 189, 248, 0.85));
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-start {
+  filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.95));
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-tip {
+  filter: drop-shadow(0 0 10px rgba(52, 211, 153, 0.95));
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-goal {
+  filter: drop-shadow(0 0 12px rgba(251, 113, 133, 0.95));
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-goal .node-hit {
+  stroke: #fb7185;
+  stroke-width: 8;
+  fill: rgba(251, 113, 133, 0.18);
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-via {
+  filter: drop-shadow(0 0 10px rgba(167, 139, 250, 0.95));
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-via .node-hit {
+  stroke: #a78bfa;
+  stroke-width: 7;
+  fill: rgba(167, 139, 250, 0.18);
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-candidate {
+  opacity: 1;
+  filter: drop-shadow(0 0 10px rgba(52, 211, 153, 0.9));
+}
+
+.arcarum-map-svg.is-routing .map-node.is-route-candidate .node-hit {
+  fill: rgba(52, 211, 153, 0.2);
+  stroke: #34d399;
+  stroke-width: 7;
+}
+
+.map-route-line {
+  stroke: #38bdf8;
+  stroke-width: 14;
+  stroke-linecap: round;
+  opacity: 0.9;
+  filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.8));
+}

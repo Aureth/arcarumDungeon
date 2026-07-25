@@ -1,0 +1,11 @@
+﻿{
+    "t":  "2026-07-24T10:00:20.414Z",
+    "method":  "GET",
+    "path":  "/arcarum3/dungeon/content/index/0",
+    "status":  200,
+    "mimeType":  "text/html",
+    "request":  null,
+    "response":  {
+                     "redirect":  "#arcarum3/dungeon_result"
+                 }
+}

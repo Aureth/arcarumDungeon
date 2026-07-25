@@ -1,0 +1,362 @@
+[
+  {
+    "i": 1,
+    "t": "2026-07-24T04:43:47.126Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/move_node",
+    "reqKeys": [
+      "{\"special_token\":null,\"node_id\":36}"
+    ],
+    "resKeys": [
+      "before_current_node_id",
+      "after_current_node_id",
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "redirect_scene",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 2,
+    "t": "2026-07-24T04:43:47.459Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 3,
+    "t": "2026-07-24T04:43:47.662Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 4,
+    "t": "2026-07-24T04:43:48.006Z",
+    "method": "GET",
+    "path": "/arcarum3/dungeon/content/shop_index",
+    "reqKeys": null,
+    "resKeys": [
+      "data",
+      "option",
+      "display_list"
+    ]
+  },
+  {
+    "i": 5,
+    "t": "2026-07-24T04:43:48.182Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/1",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 6,
+    "t": "2026-07-24T04:43:48.183Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 7,
+    "t": "2026-07-24T04:43:59.591Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/2",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 8,
+    "t": "2026-07-24T04:44:09.580Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/purchase_dungeon_shop_item",
+    "reqKeys": [
+      "{\"special_token\":null,\"lineup_id\":1,\"num\":1}"
+    ],
+    "resKeys": [
+      "before_coin",
+      "after_coin",
+      "is_all_purchased"
+    ]
+  },
+  {
+    "i": 9,
+    "t": "2026-07-24T04:44:10.919Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 10,
+    "t": "2026-07-24T04:44:15.230Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event_unlock_weapon",
+    "reqKeys": [
+      "{\"special_token\":null,\"weapon_positions\":[\"11\"]}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 11,
+    "t": "2026-07-24T04:44:17.452Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/2",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 12,
+    "t": "2026-07-24T04:44:20.711Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/1",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 13,
+    "t": "2026-07-24T04:44:40.123Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/purchase_dungeon_shop_item",
+    "reqKeys": [
+      "{\"special_token\":null,\"lineup_id\":6,\"num\":1}"
+    ],
+    "resKeys": [
+      "before_coin",
+      "after_coin",
+      "is_all_purchased"
+    ]
+  },
+  {
+    "i": 14,
+    "t": "2026-07-24T04:44:41.452Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/1",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 15,
+    "t": "2026-07-24T04:44:43.041Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/purchase_dungeon_shop_item",
+    "reqKeys": [
+      "{\"special_token\":null,\"lineup_id\":5,\"num\":1}"
+    ],
+    "resKeys": [
+      "before_coin",
+      "after_coin",
+      "is_all_purchased"
+    ]
+  },
+  {
+    "i": 16,
+    "t": "2026-07-24T04:44:44.056Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/1",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 17,
+    "t": "2026-07-24T04:44:46.452Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/purchase_dungeon_shop_item",
+    "reqKeys": [
+      "{\"special_token\":null,\"lineup_id\":4,\"num\":1}"
+    ],
+    "resKeys": [
+      "before_coin",
+      "after_coin",
+      "is_all_purchased"
+    ]
+  },
+  {
+    "i": 18,
+    "t": "2026-07-24T04:44:47.528Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/1",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 19,
+    "t": "2026-07-24T04:44:48.311Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/2",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 20,
+    "t": "2026-07-24T04:44:52.193Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/purchase_dungeon_shop_item",
+    "reqKeys": [
+      "{\"special_token\":null,\"lineup_id\":2,\"num\":1}"
+    ],
+    "resKeys": [
+      "before_coin",
+      "after_coin",
+      "is_all_purchased"
+    ]
+  },
+  {
+    "i": 21,
+    "t": "2026-07-24T04:44:53.485Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 22,
+    "t": "2026-07-24T04:44:58.654Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event_unlock_summon",
+    "reqKeys": [
+      "{\"special_token\":null,\"summon_positions\":[],\"sub_summon_positions\":[\"2\"]}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 23,
+    "t": "2026-07-24T04:45:00.957Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/dungeon_shop_lineup/2",
+    "reqKeys": null,
+    "resKeys": [
+      "item_list"
+    ]
+  },
+  {
+    "i": 24,
+    "t": "2026-07-24T04:45:03.815Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/finish_dungeon_shop",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "success"
+    ]
+  },
+  {
+    "i": 25,
+    "t": "2026-07-24T04:45:04.836Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  {
+    "i": 26,
+    "t": "2026-07-24T04:45:05.043Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/finish_node_event",
+    "reqKeys": [
+      "{\"special_token\":null}"
+    ],
+    "resKeys": [
+      "node_type",
+      "dungeon_status",
+      "is_delete_node",
+      "is_visited_node",
+      "miasma_info",
+      "special_incident_appearance_info",
+      "hint",
+      "total_turn",
+      "tutorial_info"
+    ]
+  }
+]

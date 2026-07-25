@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "t": "2026-07-25T03:34:38.649Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event",
+    "request": {
+      "special_token": null
+    },
+    "response_keys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  "response": {
+    "node_type": 5,
+    "dungeon_status": 4,
+    "miasma_info": {
+      "before": {
+        "is_miasmic": false,
+        "step": null,
+        "miasma_stop_countdown": null,
+        "level": null,
+        "status": null,
+        "cjs_name": "",
+        "bgm": "364_solomonis_map1_full.mp3",
+        "base_pattern_id": null,
+        "pattern_id": null,
+        "center_node_id": null,
+        "center_position_x": null,
+        "center_position_y": null
+      },
+      "after": {
+        "is_miasmic": false,
+        "step": null,
+        "miasma_stop_countdown": null,
+        "level": null,
+        "status": null,
+        "cjs_name": "",
+        "bgm": "364_solomonis_map1_full.mp3",
+        "base_pattern_id": null,
+        "pattern_id": null,
+        "center_node_id": null,
+        "center_position_x": null,
+        "center_position_y": null
+      },
+      "shrink_node_ids": []
+    },
+    "action_scenario_list": [],
+    "total_turn": 4,
+    "tutorial_info": {
+      "start_tutorial_id": null,
+      "select_id": null,
+      "message_list": [],
+      "mission": null,
+      "step": null
+    }
+  }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "index":  5,
+    "url":  "https://game.granbluefantasy.jp/rest/arcarum3/dungeon/proceed_node_event?_=1784895077445\u0026t=1784895077445\u0026uid=0",
+    "path":  "/rest/arcarum3/dungeon/proceed_node_event",
+    "method":  "POST",
+    "started":  "2026-07-24T12:11:17.445Z",
+    "post":  "{\"special_token\":null}",
+    "bodyLen":  738
+}

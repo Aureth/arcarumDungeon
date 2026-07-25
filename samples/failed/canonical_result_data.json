@@ -1,0 +1,53 @@
+﻿{
+    "redirect_from_dungeon":  "#arcarum3/dungeon_result",
+    "path":  "/arcarum3/dungeon/result/content/index",
+    "bgm":  "364_solomonis_map1_full.mp3",
+    "result_data":  {
+                        "is_success":  false,
+                        "is_first_tutorial_result":  false,
+                        "is_second_tutorial_result":  false,
+                        "dungeon_id":  1,
+                        "reward_list":  [
+                                            {
+                                                "item_kind":  "17",
+                                                "item_id":  "20402",
+                                                "item_num":  "1"
+                                            },
+                                            {
+                                                "item_kind":  "75",
+                                                "item_id":  "1",
+                                                "item_num":  "2",
+                                                "rarity_reward_name":  "",
+                                                "rarity_reward_image":  ""
+                                            },
+                                            {
+                                                "item_kind":  "75",
+                                                "item_id":  "2",
+                                                "item_num":  "2",
+                                                "rarity_reward_name":  "",
+                                                "rarity_reward_image":  ""
+                                            }
+                                        ],
+                        "blessing_upgrade_point_info":  {
+                                                            "before":  22650,
+                                                            "after":  23150,
+                                                            "is_max":  false
+                                                        },
+                        "arcarum3_point_info":  {
+                                                    "before":  7530,
+                                                    "after":  7630,
+                                                    "is_max":  false
+                                                },
+                        "explore_level_info":  {
+                                                   "explore_exp":  50,
+                                                   "before_explore_level":  21,
+                                                   "before_explore_exp_width":  23,
+                                                   "after_explore_level":  21,
+                                                   "after_explore_exp_width":  36.8,
+                                                   "max_explore_level":  100,
+                                                   "reward_list":  [
+
+                                                                   ]
+                                               }
+                    }
+}

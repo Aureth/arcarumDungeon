@@ -1,0 +1,18 @@
+{
+  "t": "2026-07-24T04:44:52.193Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/purchase_dungeon_shop_item",
+  "query": {
+    "_": "1784868292192",
+    "t": "1784868292193",
+    "uid": "0"
+  },
+  "request": {
+    "{\"special_token\":null,\"lineup_id\":2,\"num\":1}": ""
+  },
+  "response": {
+    "before_coin": 1133,
+    "after_coin": 633,
+    "is_all_purchased": false
+  }
+}

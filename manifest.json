@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "arcarum-dungeon",
+  "version": "0.1.0",
+  "description": "贤者肉鸽助手：地图展示与路线规划（只监听、只在扩展弹窗展示）",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "打开贤者肉鸽助手",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.granbluefantasy.jp/*",
+        "*://gbf.game.mbga.jp/*"
+      ],
+      "js": ["src/content/passive.js"],
+      "run_at": "document_end",
+      "world": "ISOLATED"
+    }
+  ],
+  "permissions": ["storage", "tabs", "windows", "scripting"],
+  "host_permissions": [
+    "*://*.granbluefantasy.jp/*",
+    "*://gbf.game.mbga.jp/*",
+    "*://*.akamaized.net/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["src/content/inject.js"],
+      "matches": [
+        "*://*.granbluefantasy.jp/*",
+        "*://gbf.game.mbga.jp/*"
+      ]
+    }
+  ],
+  "minimum_chrome_version": "120"
+}

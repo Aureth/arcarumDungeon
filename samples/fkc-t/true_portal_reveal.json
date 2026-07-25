@@ -1,0 +1,48 @@
+﻿{
+    "source":  "fkc-t.har",
+    "note":  "HAR starts already at researcher node 80 (no move_node); flow is proceed -\u003e choose guidebook -\u003e spacebook_status_add reveals true portal",
+    "at_content_index":  {
+                             "portals_before":  [
+                                                    {
+                                                        "special_incident_id":  6,
+                                                        "node_id":  69
+                                                    },
+                                                    {
+                                                        "special_incident_id":  6,
+                                                        "node_id":  104
+                                                    },
+                                                    {
+                                                        "special_incident_id":  6,
+                                                        "node_id":  136
+                                                    }
+                                                ],
+                             "current_node_id":  80,
+                             "true_castle":  {
+                                                 "special_incident_id":  4,
+                                                 "node_id":  8
+                                             },
+                             "researcher":  {
+                                                "special_incident_id":  8,
+                                                "node_id":  80
+                                            }
+                         },
+    "reveal_in":  "proceed_node_event_spacebook_status_add",
+    "reveal":  {
+                   "action_type_7":  "delete nodes (fake portals + researcher)",
+                   "delete_node_ids":  [
+                                           104,
+                                           69,
+                                           80
+                                       ],
+                   "true_portal":  {
+                                       "node_id":  136,
+                                       "action_type":  11,
+                                       "special_incident_id":  5
+                                   }
+               },
+    "chosen_guidebook":  {
+                             "status_ids":  [
+                                                60
+                                            ]
+                         }
+}

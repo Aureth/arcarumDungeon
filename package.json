@@ -1,0 +1,16 @@
+{
+  "name": "arcarum-dungeon",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Granblue Fantasy Arcarum3 dungeon helper (listen-only Chrome extension)",
+  "scripts": {
+    "preview:map": "echo Open preview/index.html via a static server",
+    "check:syntax": "node --check src/background/service-worker.js && node --check src/content/passive.js && node --check src/panel/main.js && node --check src/map/dungeonEvents.js && node --check src/map/spellbookModel.js && node --check src/map/partyModel.js && node --check src/path/search.js",
+    "catalog:spellbook": "node scripts/build-spellbook-catalog.mjs",
+    "pack": "node scripts/pack-extension.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

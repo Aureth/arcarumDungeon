@@ -1,0 +1,26 @@
+﻿[
+    {
+        "i":  1,
+        "t":  "2026-07-24T10:00:19.636Z",
+        "method":  "POST",
+        "path":  "/rest/skyscope/complete_mission",
+        "status":  200,
+        "resKeys":  "mission_list,reward_list,rank_up_info,job_levelup_info,usable_zenith_type,grade_up_info,needs_update_present"
+    },
+    {
+        "i":  2,
+        "t":  "2026-07-24T10:00:20.414Z",
+        "method":  "GET",
+        "path":  "/arcarum3/dungeon/content/index/0",
+        "status":  200,
+        "resKeys":  "redirect"
+    },
+    {
+        "i":  3,
+        "t":  "2026-07-24T10:00:20.619Z",
+        "method":  "GET",
+        "path":  "/arcarum3/dungeon/result/content/index",
+        "status":  200,
+        "resKeys":  "data,option,display_list"
+    }
+]

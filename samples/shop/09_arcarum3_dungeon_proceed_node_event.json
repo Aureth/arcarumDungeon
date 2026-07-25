@@ -1,0 +1,1330 @@
+{
+  "t": "2026-07-24T04:44:10.919Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/proceed_node_event",
+  "query": {
+    "_": "1784868250918",
+    "t": "1784868250918",
+    "uid": "0"
+  },
+  "request": {
+    "{\"special_token\":null}": ""
+  },
+  "response": {
+    "node_type": 8,
+    "dungeon_status": 3,
+    "miasma_info": {
+      "before": {
+        "is_miasmic": true,
+        "step": 10,
+        "miasma_stop_countdown": 18,
+        "level": 1,
+        "status": 1,
+        "cjs_name": "miasmaarea",
+        "bgm": "365_solomonis_map2_full.mp3",
+        "base_pattern_id": 4,
+        "pattern_id": 1,
+        "center_node_id": null,
+        "center_position_x": 1994,
+        "center_position_y": 1132
+      },
+      "after": {
+        "is_miasmic": true,
+        "step": 10,
+        "miasma_stop_countdown": 18,
+        "level": 1,
+        "status": 1,
+        "cjs_name": "miasmaarea",
+        "bgm": "365_solomonis_map2_full.mp3",
+        "base_pattern_id": 4,
+        "pattern_id": 1,
+        "center_node_id": null,
+        "center_position_x": 1994,
+        "center_position_y": 1132
+      },
+      "shrink_node_ids": []
+    },
+    "action_scenario_list": [
+      {
+        "scenario_type": 3,
+        "action_type": 200,
+        "candidate_num": 0,
+        "select_num_min": 1,
+        "select_num_max": 0,
+        "deck_weapon": {
+          "skin_weapon_id": null,
+          "skin_weapon_id_2": null,
+          "use_skin_weapon_effect": "0",
+          "use_skin_weapon_effect_2": "0",
+          "weapons": {
+            "1": {
+              "param": {
+                "id": 4373110573,
+                "image_id": "1040022900",
+                "level": "150",
+                "attack": "3416",
+                "hp": "294",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "0",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040022900",
+                "name": "フルンティング",
+                "attribute": "3",
+                "kind": "1",
+                "rarity": "4",
+                "is_group": "26",
+                "series_id": "35",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "0",
+                "skill2_display": "0",
+                "skill3_display": "",
+                "skill4_display": "0"
+              },
+              "skill1": {
+                "id": "1925",
+                "description": "<span class=text-small>バトル開始時にサーヴェイジ・ミソロジー効果(毎ターンダメージを受けるが攻撃UP/防御大幅UP/ターン進行時に攻撃行動を2回行う)<br>◆メイン装備時/主人公のみ</span>",
+                "image": "skill_job_weapon",
+                "attribute": "",
+                "name": "サーヴェイジ・ミソロジー"
+              },
+              "skill2": {
+                "id": "1926",
+                "description": "<span class=text-small>土属性キャラが受けるターンダメージを軽減/ターンダメージを受けた時、土属性追撃効果(1回)<br>◆メイン装備時</span>",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "アバンドン・ロール"
+              },
+              "skill3": {
+                "id": "132",
+                "description": "土属性キャラのHPが少ないほど攻撃力が上昇(大)",
+                "image": "skill_backwater_3_3",
+                "attribute": "3",
+                "name": "地裂の背水"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": false
+            },
+            "2": {
+              "param": {
+                "id": 4355438878,
+                "image_id": "1040809400_03",
+                "level": "250",
+                "attack": "4185",
+                "hp": "484",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "25"
+              },
+              "master": {
+                "id": "1040809400",
+                "name": "絶対否定の竪琴",
+                "attribute": "3",
+                "kind": "9",
+                "rarity": "4",
+                "is_group": "17",
+                "series_id": "3",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "0",
+                "skill3_display": "0",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "2194",
+                "description": "<span class=text-small>土属性キャラの攻撃力と最大HPが上昇(大)/与ダメージUP(大)</span>",
+                "image": "skill_atk_hp_rise_3_3",
+                "attribute": "3",
+                "name": "地裂の神醒"
+              },
+              "skill2": {
+                "id": "2209",
+                "description": "アビリティのダメージ上限上昇/アビリティ命中確率上昇",
+                "image": "skill_ability_limit_3",
+                "attribute": "",
+                "name": "ベータ・リベレイション・アルブスII"
+              },
+              "skill3": {
+                "id": "2226",
+                "description": "<span class=text-small>土属性キャラの攻撃力上昇/ダメージ上限上昇/アビリティダメージ上限上昇/アビリティの与ダメージUP<br>◆スキル「創樹方陣」または「餓金禁呪」または「土」「大地」「地裂」の効果上昇量が合計280%以上で発動</span>",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "神土の極技"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": false
+            },
+            "3": {
+              "param": {
+                "id": 4898673352,
+                "image_id": "1040220300",
+                "level": "200",
+                "attack": "4080",
+                "hp": "482",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "1"
+              },
+              "master": {
+                "id": "1040220300",
+                "name": "万象尽滅の三又槍",
+                "attribute": "3",
+                "kind": "3",
+                "rarity": "4",
+                "is_group": "30",
+                "series_id": "44",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "0",
+                "skill2_display": "0",
+                "skill3_display": "0",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "2626",
+                "description": "土属性キャラの攻撃力上昇(特大)/破壊属性追撃効果(特大)",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "破壊の神刃III"
+              },
+              "skill2": {
+                "id": "2644",
+                "description": "土属性キャラの最大HP上昇(特大)/破壊属性奥義追撃効果(特大)",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "再生の神守III"
+              },
+              "skill3": {
+                "id": "2684",
+                "description": "<span class=text-small>土属性キャラの奥義ダメージ上限UP/奥義の与ダメージ上昇/有利な属性の敵に対して与ダメージUP/水属性ダメージ軽減　◆スキル「創樹方陣」または「餓金禁呪」または「土」「大地」「地裂」の効果上昇量が合計280%以上で発動</span>",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "闘争の神奥II"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": false
+            },
+            "4": {
+              "param": {
+                "id": 4685514858,
+                "image_id": "1040518000",
+                "level": "150",
+                "attack": "3762",
+                "hp": "312",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040518000",
+                "name": "スウィートサプライズ",
+                "attribute": "3",
+                "kind": "6",
+                "rarity": "4",
+                "is_group": "",
+                "series_id": "",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "",
+                "skill3_display": "0",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "428",
+                "description": "土属性キャラのHPが少ないほど防御力上昇(大)",
+                "image": "skill_guard_3_3",
+                "attribute": "3",
+                "name": "地裂の堅守"
+              },
+              "skill2": {
+                "id": "21",
+                "description": "土属性キャラの最大HP上昇(中)",
+                "image": "skill_hp_3_2",
+                "attribute": "3",
+                "name": "大地の守護"
+              },
+              "skill3": {
+                "id": "1744",
+                "description": "土属性キャラのアビリティの与ダメージ上昇",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "界の妙技"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": false
+            },
+            "5": {
+              "param": {
+                "id": 4856138439,
+                "image_id": "1040425600",
+                "level": "150",
+                "attack": "3270",
+                "hp": "498",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040425600",
+                "name": "医王善杖",
+                "attribute": "3",
+                "kind": "5",
+                "rarity": "4",
+                "is_group": "6",
+                "series_id": "2",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "",
+                "skill3_display": "0",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "2608",
+                "description": "土属性キャラに土属性奥義追撃効果(大)",
+                "image": "skill_special_skill_concurrent_attack_3_3",
+                "attribute": "3",
+                "name": "地裂の襲奥"
+              },
+              "skill2": {
+                "id": "2540",
+                "description": "土属性キャラが敵の防御力を一定割合無視(大)/攻撃力上昇(小)",
+                "image": "skill_penetrate_defense_3_3",
+                "attribute": "3",
+                "name": "地裂の貫破"
+              },
+              "skill3": {
+                "id": "2614",
+                "description": "<span class=text-small>土属性キャラのチェイン与ダメージUP/奥義の与ダメージUP<br>◆スキル「創樹方陣」または「餓金禁呪」または「土」「大地」「地裂」の効果上昇量が合計280%以上で性能UP</span>",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "アンバー・ポルトス"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": false
+            },
+            "6": {
+              "param": {
+                "id": 4459572793,
+                "image_id": "1040712800",
+                "level": "200",
+                "attack": "4317",
+                "hp": "451",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "20"
+              },
+              "master": {
+                "id": "1040712800",
+                "name": "豊穣と恩愛の寿ぎ",
+                "attribute": "3",
+                "kind": "8",
+                "rarity": "4",
+                "is_group": "27",
+                "series_id": "40",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "0",
+                "skill3_display": "0",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "1455",
+                "description": "経過ターンに応じて土属性キャラの攻撃力が上昇",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "ガレヲンの巌迫"
+              },
+              "skill2": {
+                "id": "2051",
+                "description": "土属性のキャラが無属性の敵に対して与ダメージUP",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "金の威烈"
+              },
+              "skill3": {
+                "id": "1230",
+                "description": "<span class=text-small>土属性キャラの攻撃力と最大HPが上昇(大)</span>",
+                "image": "skill_god_3_3",
+                "attribute": "3",
+                "name": "地裂の神威"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            },
+            "7": {
+              "param": {
+                "id": 4783417540,
+                "image_id": "1040028500",
+                "level": "150",
+                "attack": "3415",
+                "hp": "272",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "0",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040028500",
+                "name": "ヘルデンヒュムネ",
+                "attribute": "3",
+                "kind": "1",
+                "rarity": "4",
+                "is_group": "6",
+                "series_id": "2",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "",
+                "skill3_display": "",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "2572",
+                "description": "<span class=text-small>土属性キャラの攻撃力上昇(中)/クリティカル確率上昇(中)/防御力-10%</span>",
+                "image": "skill_blood_rage_3_2",
+                "attribute": "3",
+                "name": "大地の血怒"
+              },
+              "skill2": {
+                "id": "2578",
+                "description": "土属性キャラに土属性追撃効果(中)",
+                "image": "skill_concurrent_attack_3_2",
+                "attribute": "3",
+                "name": "大地の襲刃"
+              },
+              "skill3": {
+                "id": "2584",
+                "description": "土属性キャラがクリティカル発動時に与ダメージUP(中)",
+                "image": "skill_tec_rise_3_2",
+                "attribute": "3",
+                "name": "大地の戦技"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            },
+            "8": {
+              "param": {
+                "id": 4706419416,
+                "image_id": "1040916800",
+                "level": "150",
+                "attack": "4182",
+                "hp": "321",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040916800",
+                "name": "ブラッドコーラル",
+                "attribute": "3",
+                "kind": "10",
+                "rarity": "4",
+                "is_group": "6",
+                "series_id": "2",
+                "pre_weapon_skill_index": "1",
+                "skill1_display": "0",
+                "skill2_display": "",
+                "skill3_display": "",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "2027",
+                "description": "スキル「土」「大地」「地裂」の効果が30%UP",
+                "image": "skill_optimus_3",
+                "attribute": "3",
+                "name": "オプティマスブースト・アース"
+              },
+              "skill2": {
+                "id": "376",
+                "description": "<span class=text-small>土属性キャラの攻撃力と最大HPが上昇(小)</span>",
+                "image": "skill_god_3",
+                "attribute": "3",
+                "name": "土の神威"
+              },
+              "skill3": {
+                "id": "2033",
+                "description": "土属性キャラの通常攻撃の与ダメージUP(大)",
+                "image": "skill_normal_rise_3_3",
+                "attribute": "3",
+                "name": "地裂の衝破"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            },
+            "9": {
+              "param": {
+                "id": 4287606177,
+                "image_id": "1040020900",
+                "level": "150",
+                "attack": "3831",
+                "hp": "385",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040020900",
+                "name": "ワールド・エンド",
+                "attribute": "3",
+                "kind": "1",
+                "rarity": "4",
+                "is_group": "6",
+                "series_id": "2",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "",
+                "skill3_display": "",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "1646",
+                "description": "<span class=text-small>土属性キャラのアビリティダメージ上限UP(大)/アビリティの与ダメージ上昇(大)</span>",
+                "image": "skill_train_3_3",
+                "attribute": "3",
+                "name": "地裂の技錬"
+              },
+              "skill2": {
+                "id": "869",
+                "description": "<span class=text-small>土属性キャラの攻撃力上昇(小)/トリプルアタック確率上昇(小)</span>",
+                "image": "skill_ranbu_3_1",
+                "attribute": "3",
+                "name": "土の乱舞"
+              },
+              "skill3": null,
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            },
+            "10": {
+              "param": {
+                "id": 4474469027,
+                "image_id": "1040618200",
+                "level": "150",
+                "attack": "3086",
+                "hp": "337",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "0",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040618200",
+                "name": "パイルスマッシュ",
+                "attribute": "3",
+                "kind": "7",
+                "rarity": "4",
+                "is_group": "6",
+                "series_id": "2",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "0",
+                "skill2_display": "0",
+                "skill3_display": "",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "1790",
+                "description": "土属性キャラの与ダメージ上昇",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "界の約定"
+              },
+              "skill2": {
+                "id": "1846",
+                "description": "装備している「格闘」の数が多いほど攻撃力上昇",
+                "image": "skill_job_weapon",
+                "attribute": "",
+                "name": "ボルテージ・オブ・ガントレットII"
+              },
+              "skill3": {
+                "id": "1782",
+                "description": "土属性キャラのダメージ上限上昇",
+                "image": "skill_job_weapon",
+                "attribute": "3",
+                "name": "界の真髄"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            },
+            "11": {
+              "param": {
+                "id": 4813569364,
+                "image_id": "1040411100",
+                "level": "200",
+                "attack": "3668",
+                "hp": "500",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "10"
+              },
+              "master": {
+                "id": "1040411100",
+                "name": "オメガロッド",
+                "attribute": "4",
+                "kind": "5",
+                "rarity": "4",
+                "is_group": "7",
+                "series_id": "13",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "0",
+                "skill3_display": "0",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "711",
+                "description": "得意武器が「杖」のキャラの攻撃力とHP上昇(大)/連続攻撃確率上昇(大)",
+                "image": "skill_weapon_da_5",
+                "attribute": "",
+                "name": "バクラム・ビス"
+              },
+              "skill2": {
+                "id": "761",
+                "description": "チェインバーストのダメージ上限上昇",
+                "image": "skill_chain_limit",
+                "attribute": "",
+                "name": "スカンデレ・カテーナ"
+              },
+              "skill3": {
+                "id": "1810",
+                "description": "奥義ゲージ上昇量UP",
+                "image": "skill_job_weapon",
+                "attribute": "",
+                "name": "フルゴル・エーラーティオ"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            },
+            "12": {
+              "param": {
+                "id": 4399825292,
+                "image_id": "1040815400",
+                "level": "150",
+                "attack": "3253",
+                "hp": "440",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "10",
+                "arousal_form": "1",
+                "arousal_exp": "5400",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": true,
+                  "level": 10,
+                  "form": 1,
+                  "form_name": "攻撃",
+                  "remain_for_next_level": 0,
+                  "width": 100,
+                  "is_complete_condition": true,
+                  "release_conditions": [
+                    {
+                      "condition_type": "1",
+                      "condition_value": "150",
+                      "is_cleared": true
+                    }
+                  ],
+                  "max_level": 10,
+                  "total_bonus": {
+                    "2": [
+                      {
+                        "name": "通常D上限",
+                        "image": "bonus_1",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 2
+                      }
+                    ],
+                    "3": [
+                      {
+                        "name": "EX攻刃",
+                        "image": "bonus_1",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 5
+                      }
+                    ],
+                    "4": [
+                      {
+                        "name": "HP",
+                        "image": "bonus_14",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 5
+                      }
+                    ],
+                    "5": [
+                      {
+                        "name": "通常D上限",
+                        "image": "bonus_1",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 2
+                      }
+                    ],
+                    "6": [
+                      {
+                        "name": "EX攻刃",
+                        "image": "bonus_1",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 5
+                      }
+                    ],
+                    "7": [
+                      {
+                        "name": "HP",
+                        "image": "bonus_14",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 5
+                      }
+                    ],
+                    "8": [
+                      {
+                        "name": "通常D上限",
+                        "image": "bonus_1",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 2
+                      }
+                    ],
+                    "9": [
+                      {
+                        "name": "通常D上限",
+                        "image": "bonus_1",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 2
+                      }
+                    ],
+                    "10": [
+                      {
+                        "name": "通常D上限",
+                        "image": "bonus_1",
+                        "attribute_image": "",
+                        "weapon_kind_images": [
+                          "4",
+                          "5"
+                        ],
+                        "disp_string": "+%s%",
+                        "effect_value": 2
+                      }
+                    ]
+                  },
+                  "total_acquired_bonus": [
+                    {
+                      "status_id": "222",
+                      "level": "2",
+                      "name": "通常D上限",
+                      "effect_value": "10",
+                      "disp_string": "+%s%",
+                      "image": "bonus_1",
+                      "attribute_image": "",
+                      "weapon_kind_images": [
+                        "4",
+                        "5"
+                      ],
+                      "unit_type": "1"
+                    },
+                    {
+                      "status_id": "227",
+                      "level": "3",
+                      "name": "EX攻刃",
+                      "effect_value": "10",
+                      "disp_string": "+%s%",
+                      "image": "bonus_1",
+                      "attribute_image": "",
+                      "weapon_kind_images": [
+                        "4",
+                        "5"
+                      ],
+                      "unit_type": "1"
+                    },
+                    {
+                      "status_id": "232",
+                      "level": "4",
+                      "name": "HP",
+                      "effect_value": "10",
+                      "disp_string": "+%s%",
+                      "image": "bonus_14",
+                      "attribute_image": "",
+                      "weapon_kind_images": [
+                        "4",
+                        "5"
+                      ],
+                      "unit_type": "1"
+                    }
+                  ],
+                  "skill": [
+                    {
+                      "skill_id": 2170,
+                      "name": "通常攻撃ダメージ上限",
+                      "comment": "得意武器が「斧」「杖」のキャラの通常攻撃ダメージ上限上昇",
+                      "image": "ex_skill_normal_limit",
+                      "disp_string": "+%s%",
+                      "unit_type": 1,
+                      "display_type": 0,
+                      "effect_value": "10",
+                      "acquired_awakening_level": null,
+                      "acquired_skill": true
+                    },
+                    {
+                      "skill_id": 2274,
+                      "name": "EX攻刃",
+                      "comment": "得意武器が「斧」「杖」のキャラの攻撃力上昇",
+                      "image": "ex_skill_atk_ex",
+                      "disp_string": "+%s%",
+                      "unit_type": 1,
+                      "display_type": 0,
+                      "effect_value": "10",
+                      "acquired_awakening_level": null,
+                      "acquired_skill": true
+                    },
+                    {
+                      "skill_id": 2269,
+                      "name": "HP",
+                      "comment": "得意武器が「斧」「杖」のキャラの最大HP上昇",
+                      "image": "ex_skill_hp",
+                      "disp_string": "+%s%",
+                      "unit_type": 1,
+                      "display_type": 0,
+                      "effect_value": "10",
+                      "acquired_awakening_level": null,
+                      "acquired_skill": true
+                    }
+                  ],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "15"
+              },
+              "master": {
+                "id": "1040815400",
+                "name": "アンゲルス・オブ・ワールド",
+                "attribute": "4",
+                "kind": "9",
+                "rarity": "4",
+                "is_group": "28",
+                "series_id": "38",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "0",
+                "skill3_display": "",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "1996",
+                "description": "攻撃力上昇(特大)/最大HP上昇(小)",
+                "image": "skill_job_weapon",
+                "attribute": "",
+                "name": "新世界の福音"
+              },
+              "skill2": {
+                "id": "2167",
+                "description": "<span class=text-small>得意武器が「斧」「杖」のキャラの通常攻撃与ダメージUP<br>◆アーカルムの転世でさらに通常攻撃与ダメージUP</span>",
+                "image": "skill_weapon_sephiraous_4",
+                "attribute": "",
+                "name": "セフィラウス・スタックスII"
+              },
+              "skill3": null,
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            },
+            "13": {
+              "param": {
+                "id": 4354854658,
+                "image_id": "1040215500",
+                "level": "200",
+                "attack": "3516",
+                "hp": "440",
+                "bonus_attack": 0,
+                "bonus_hp": 0,
+                "adequate_flag": true,
+                "quality": "99",
+                "is_user_level": true,
+                "arousal_level": "1",
+                "arousal_form": "1",
+                "arousal_exp": "0",
+                "augment_image": [],
+                "augment_skill_icon_image": [],
+                "augment_skill_info": [],
+                "arousal": {
+                  "is_arousal_weapon": false,
+                  "level": null,
+                  "form": null,
+                  "form_name": null,
+                  "remain_for_next_level": null,
+                  "width": null,
+                  "is_complete_condition": false,
+                  "release_conditions": [],
+                  "max_level": null,
+                  "total_bonus": null,
+                  "total_acquired_bonus": null,
+                  "skill": [],
+                  "is_caution": false
+                },
+                "odiant": {
+                  "is_odiant_weapon": false,
+                  "exorcision_level": 0,
+                  "max_exorcision_level": 0,
+                  "reduction_effect_value": 0
+                },
+                "skill_level": "20"
+              },
+              "master": {
+                "id": "1040215500",
+                "name": "タイ・オブ・ザ・ハングドマン",
+                "attribute": "3",
+                "kind": "3",
+                "rarity": "4",
+                "is_group": "23",
+                "series_id": "30",
+                "pre_weapon_skill_index": "",
+                "skill1_display": "",
+                "skill2_display": "0",
+                "skill3_display": "",
+                "skill4_display": ""
+              },
+              "skill1": {
+                "id": "1829",
+                "description": "<span class=text-small>土属性キャラの攻撃力上昇(特大)/ターン終了時、強化効果が12個以上ある土属性キャラのHP回復</span>",
+                "image": "skill_evoker_3",
+                "attribute": "3",
+                "name": "愚者と刑死者の忍耐"
+              },
+              "skill2": {
+                "id": "1959",
+                "description": "<span class=text-small>土属性キャラのダメージ上限UP　<br>◆アーカルムの転世でさらにダメージ上限UP</span>",
+                "image": "skill_limit_arcarum_3",
+                "attribute": "3",
+                "name": "セフィラマキシ・アース"
+              },
+              "skill3": {
+                "id": "376",
+                "description": "<span class=text-small>土属性キャラの攻撃力と最大HPが上昇(小)</span>",
+                "image": "skill_god_3",
+                "attribute": "3",
+                "name": "土の神威"
+              },
+              "skill4": null,
+              "hidden_skill1": null,
+              "hidden_skill2": null,
+              "is_position_locked": true
+            }
+          },
+          "weapons_attack": 18713,
+          "weapons_hp": 2070,
+          "weapon_kind_replace": {
+            "weapon": 1
+          },
+          "weapon_replace": {
+            "weapon": "1040022900"
+          },
+          "is_open_additional_weapon": true,
+          "is_effective_companionweapon": false,
+          "is_use_additional_weapon": true
+        },
+        "unlock_count": 1
+      }
+    ],
+    "total_turn": 66,
+    "tutorial_info": {
+      "start_tutorial_id": null,
+      "select_id": null,
+      "message_list": [],
+      "mission": null,
+      "step": null
+    }
+  }
+}

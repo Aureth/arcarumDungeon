@@ -1,0 +1,34 @@
+{
+  "item_list": [
+    {
+      "lineup_id": 1,
+      "item_type": "1",
+      "item_name": "ウェポン・スクロール",
+      "item_image": "scroll_01",
+      "item_comment": "摂理の異なる世界飛沫へ入った際に<br>封印された武器を解放するための巻物。",
+      "price": 200,
+      "stock_num": 0,
+      "can_purchase": false
+    },
+    {
+      "lineup_id": 2,
+      "item_type": "2",
+      "item_name": "サモン・スクロール",
+      "item_image": "scroll_02",
+      "item_comment": "摂理の異なる世界飛沫へ入った際に<br>封印された召喚石を解放するための巻物。",
+      "price": 500,
+      "stock_num": 0,
+      "can_purchase": false
+    },
+    {
+      "lineup_id": 3,
+      "item_type": "3",
+      "item_name": "フェロー・スクロール",
+      "item_image": "scroll_03",
+      "item_comment": "世界飛沫の外にいる仲間を<br>呼び出すための巻物。",
+      "price": 300,
+      "stock_num": 1,
+      "can_purchase": true
+    }
+  ]
+}

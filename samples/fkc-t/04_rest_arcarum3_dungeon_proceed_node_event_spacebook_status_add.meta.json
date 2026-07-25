@@ -1,0 +1,9 @@
+﻿{
+    "index":  4,
+    "url":  "https://game.granbluefantasy.jp/rest/arcarum3/dungeon/proceed_node_event_spacebook_status_add?_=1784895073361\u0026t=1784895073361\u0026uid=0",
+    "path":  "/rest/arcarum3/dungeon/proceed_node_event_spacebook_status_add",
+    "method":  "POST",
+    "started":  "2026-07-24T12:11:13.363Z",
+    "post":  "{\"special_token\":null,\"status_ids\":[60]}",
+    "bodyLen":  1953
+}

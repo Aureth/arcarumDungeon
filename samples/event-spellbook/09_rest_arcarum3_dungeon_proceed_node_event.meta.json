@@ -1,0 +1,16 @@
+{
+  "t": "2026-07-25T03:34:38.649Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/proceed_node_event",
+  "request": {
+    "special_token": null
+  },
+  "response_keys": [
+    "node_type",
+    "dungeon_status",
+    "miasma_info",
+    "action_scenario_list",
+    "total_turn",
+    "tutorial_info"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "t": "2026-07-25T03:32:23.071Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/move_node",
+  "request": {
+    "special_token": null,
+    "node_id": 37
+  },
+  "response_keys": [
+    "before_current_node_id",
+    "after_current_node_id",
+    "node_type",
+    "dungeon_status",
+    "miasma_info",
+    "action_scenario_list",
+    "redirect_scene",
+    "total_turn",
+    "tutorial_info"
+  ]
+}

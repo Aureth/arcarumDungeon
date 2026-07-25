@@ -1,0 +1,1010 @@
+{
+  "t": "2026-07-24T04:43:48.006Z",
+  "method": "GET",
+  "path": "/arcarum3/dungeon/content/shop_index",
+  "query": {
+    "_": "1784868144254",
+    "t": "1784868228006",
+    "uid": "0"
+  },
+  "request": null,
+  "response": {
+    "data": "%3Cdiv%20id%3D%22asset-css%22%20data-css%3D%22%2Farcarum3%2Fdungeon_shop.css%22%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22root%22%3E%3C%2Fdiv%3E%0A",
+    "option": {
+      "langMsg": {
+        "general_chat_type_message": {
+          "msgid": "general_chat_type_message",
+          "msg": "テキスト入力"
+        },
+        "guild_main_103": {
+          "msgid": "guild_main_103",
+          "msg": "送信完了"
+        },
+        "guild_main_106": {
+          "msgid": "guild_main_106",
+          "msg": "チャットを送りました。"
+        },
+        "guild_main_107": {
+          "msgid": "guild_main_107",
+          "msg": "禁止ワードが含まれています。"
+        },
+        "guild_main_108": {
+          "msgid": "guild_main_108",
+          "msg": "チャット"
+        },
+        "guild_main_114": {
+          "msgid": "guild_main_114",
+          "msg": "スタンプを送りました。"
+        },
+        "guild_main_145": {
+          "msgid": "guild_main_145",
+          "msg": "利用制限"
+        },
+        "guild_main_146": {
+          "msgid": "guild_main_146",
+          "msg": "先の利用から5秒経過すると<br>再度利用可能です。"
+        },
+        "guild_main_147": {
+          "msgid": "guild_main_147",
+          "msg": "チャット(スタンプ)"
+        },
+        "guild_main_148": {
+          "msgid": "guild_main_148",
+          "msg": "エラーにより送信できませんでした。"
+        },
+        "guild_main_149": {
+          "msgid": "guild_main_149",
+          "msg": "1文字以上入力してください。"
+        },
+        "guild_main_150": {
+          "msgid": "guild_main_150",
+          "msg": "%s文字以内で入力してください。"
+        },
+        "logout_error_01": {
+          "msgid": "logout_error_01",
+          "msg": "エラー"
+        },
+        "logout_error_02": {
+          "msgid": "logout_error_02",
+          "msg": "かんたん会員の方はログアウトできません。"
+        },
+        "menu_pop_1": {
+          "msgid": "menu_pop_1",
+          "msg": "共闘"
+        },
+        "menu_pop_2": {
+          "msgid": "menu_pop_2",
+          "msg": "移動先選択"
+        },
+        "menu_pop_3": {
+          "msgid": "menu_pop_3",
+          "msg": "停止中"
+        },
+        "tutorial_movie_1": {
+          "msgid": "tutorial_movie_1",
+          "msg": "はじブルで攻略指南！！"
+        },
+        "pop_treasure_title": {
+          "msgid": "pop_treasure_title",
+          "msg": "トレジャー"
+        },
+        "pop_treasure_title_2": {
+          "msgid": "pop_treasure_title_2",
+          "msg": "お気に入り登録"
+        },
+        "sequencequest_progress_1": {
+          "msgid": "sequencequest_progress_1",
+          "msg": "クエスト再開"
+        },
+        "item_detail_1": {
+          "msgid": "item_detail_1",
+          "msg": "アイテム詳細"
+        },
+        "common_plus_value": {
+          "msgid": "common_plus_value",
+          "msg": "+%s"
+        },
+        "permeation_1": {
+          "msgid": "permeation_1",
+          "msg": " 深度%s"
+        },
+        "prm_1": {
+          "msgid": "prm_1",
+          "msg": " 深度%s"
+        },
+        "prm_2": {
+          "msgid": "prm_2",
+          "msg": "深度%s1 / %s2"
+        },
+        "pop_get_title_1": {
+          "msgid": "pop_get_title_1",
+          "msg": "称号獲得"
+        },
+        "pop_get_title_2": {
+          "msgid": "pop_get_title_2",
+          "msg": "他称号を%s個獲得しました"
+        },
+        "pop_get_title_3": {
+          "msgid": "pop_get_title_3",
+          "msg": "称号設定"
+        },
+        "pop_select_set_title": {
+          "msgid": "pop_select_set_title",
+          "msg": "編成セット切り替え"
+        },
+        "pop_select_set_alert_1": {
+          "msgid": "pop_select_set_alert_1",
+          "msg": "このクエストでは<br>編成セットEx A、Ex Bのみ使用できます。"
+        },
+        "pop_select_set_alert_2": {
+          "msgid": "pop_select_set_alert_2",
+          "msg": "＜解放条件＞<br>アーカルムの転世 EXTREMEを<br>全てクリアすることで解放できます。"
+        },
+        "pop_select_set_alert_3": {
+          "msgid": "pop_select_set_alert_3",
+          "msg": "編成サンプルからの登録は<br>編成セットA/Bのみ登録可能です。"
+        },
+        "pop_select_set_alert_4": {
+          "msgid": "pop_select_set_alert_4",
+          "msg": "このクエストでは、<br>編成セットA、Bのみ使用できます。"
+        },
+        "pop_select_set_alert_5": {
+          "msgid": "pop_select_set_alert_5",
+          "msg": "%sからの登録は<br>編成セットA/Bのみ登録可能です。"
+        },
+        "pop_select_set_setA": {
+          "msgid": "pop_select_set_setA",
+          "msg": "Set A"
+        },
+        "pop_select_set_setB": {
+          "msgid": "pop_select_set_setB",
+          "msg": "Set B"
+        },
+        "pop_select_set_extraA": {
+          "msgid": "pop_select_set_extraA",
+          "msg": "Ex A"
+        },
+        "pop_select_set_extraB": {
+          "msgid": "pop_select_set_extraB",
+          "msg": "Ex B"
+        },
+        "pop_mission_update_title": {
+          "msgid": "pop_mission_update_title",
+          "msg": "ミッション"
+        },
+        "pop_mission_update_guild_title": {
+          "msgid": "pop_mission_update_guild_title",
+          "msg": "ミッション"
+        },
+        "pop_mission_update_user_title": {
+          "msgid": "pop_mission_update_user_title",
+          "msg": "ミッション"
+        },
+        "pop_mission_update_eventmission_title": {
+          "msgid": "pop_mission_update_eventmission_title",
+          "msg": "イベントミッション"
+        },
+        "pop_mission_update_eventpoint_title": {
+          "msgid": "pop_mission_update_eventpoint_title",
+          "msg": "フォスロジア"
+        },
+        "pop_mission_update_beginnermission_title": {
+          "msgid": "pop_mission_update_beginnermission_title",
+          "msg": "新米騎空士応援ミッション"
+        },
+        "pop_skyscope_achieved_mission_title": {
+          "msgid": "pop_skyscope_achieved_mission_title",
+          "msg": "スカイスコープ"
+        },
+        "pop_skyscope_achieved_mission_over_mission_message": {
+          "msgid": "pop_skyscope_achieved_mission_over_mission_message",
+          "msg": "他、%s件のミッションを達成"
+        },
+        "pop_skyscope_achieved_mission_got_reward": {
+          "msgid": "pop_skyscope_achieved_mission_got_reward",
+          "msg": "他、報酬を%s個獲得！"
+        },
+        "pop_to_skyscope_button": {
+          "msgid": "pop_to_skyscope_button",
+          "msg": "スカイスコープへ"
+        },
+        "pop_biography_achieved_mission_ok": {
+          "msgid": "pop_biography_achieved_mission_ok",
+          "msg": "死神代行業へ"
+        },
+        "pop_coaching_achieved_mission_title": {
+          "msgid": "pop_coaching_achieved_mission_title",
+          "msg": "シェロカルテの特別訓練"
+        },
+        "pop_coaching_achieved_mission_ok": {
+          "msgid": "pop_coaching_achieved_mission_ok",
+          "msg": "特別訓練へ"
+        },
+        "pop_coaching_grade_up_title": {
+          "msgid": "pop_coaching_grade_up_title",
+          "msg": "段位達成"
+        },
+        "pop_coaching_grade_up_title_echelon": {
+          "msgid": "pop_coaching_grade_up_title_echelon",
+          "msg": "伝位達成"
+        },
+        "txt_coaching_grade": {
+          "msgid": "txt_coaching_grade",
+          "msg": "段位"
+        },
+        "txt_coaching_grade_echelon": {
+          "msgid": "txt_coaching_grade_echelon",
+          "msg": "伝位"
+        },
+        "pop_common_rank_up_title": {
+          "msgid": "pop_common_rank_up_title",
+          "msg": "Rankアップ"
+        },
+        "pop_select_reward_title": {
+          "msgid": "pop_select_reward_title",
+          "msg": "十賢者加入応援キャンペーン"
+        },
+        "pop_select_reward_button": {
+          "msgid": "pop_select_reward_button",
+          "msg": "キャンペーンページへ"
+        },
+        "pop_common_zenith_bonus_open_title": {
+          "msgid": "pop_common_zenith_bonus_open_title",
+          "msg": "Limit Bonus 解放"
+        },
+        "pop_common_zc_up_title": {
+          "msgid": "pop_common_zc_up_title",
+          "msg": "Limit Bonus Classアップ"
+        },
+        "pop_common_jobmaster_title": {
+          "msgid": "pop_common_jobmaster_title",
+          "msg": "コンプリートボーナス習得"
+        },
+        "pop_common_jobability_title": {
+          "msgid": "pop_common_jobability_title",
+          "msg": "アビリティ習得"
+        },
+        "pop_common_comeback_title": {
+          "msgid": "pop_common_comeback_title",
+          "msg": "カムバックミッション"
+        },
+        "pop_common_comeback_ok": {
+          "msgid": "pop_common_comeback_ok",
+          "msg": "ミッションページへ"
+        },
+        "pop_common_profile_room_title": {
+          "msgid": "pop_common_profile_room_title",
+          "msg": "アイテム解放"
+        },
+        "completion_bonus_text": {
+          "msgid": "completion_bonus_text",
+          "msg": "%sのコンプリートボーナス"
+        },
+        "campaign_mission_1": {
+          "msgid": "campaign_mission_1",
+          "msg": "サマーキャンペーン"
+        },
+        "campaign_mission_2": {
+          "msgid": "campaign_mission_2",
+          "msg": "他、%s件のサマーミッションをクリア！"
+        },
+        "retire_replicard_common_1": {
+          "msgid": "retire_replicard_common_1",
+          "msg": "<br><br>未クリアクエストのため、<br>AAP%sが返却されました。<br><br>AAP: %s→<span class='txt-after-ap'>%s</span>"
+        },
+        "campaign_mission_beginner_1": {
+          "msgid": "campaign_mission_beginner_1",
+          "msg": "新米騎空士応援キャンペーン"
+        },
+        "campaign_mission_beginner_2": {
+          "msgid": "campaign_mission_beginner_2",
+          "msg": "他、%s件の新米ミッションをクリア！"
+        },
+        "campaign_mission_beginner_3": {
+          "msgid": "campaign_mission_beginner_3",
+          "msg": "新米ミッションを達成！"
+        },
+        "campaign_mission_winter_1": {
+          "msgid": "campaign_mission_winter_1",
+          "msg": "ウィンターキャンペーン"
+        },
+        "campaign_mission_winter_2": {
+          "msgid": "campaign_mission_winter_2",
+          "msg": "他、%s件のウィンターミッションをクリア！"
+        },
+        "campaign_mission_winter_3": {
+          "msgid": "campaign_mission_winter_3",
+          "msg": "ウィンターミッションを達成！"
+        },
+        "pop_button_close": {
+          "msgid": "pop_button_close",
+          "msg": "閉じる"
+        },
+        "pop_captcha_empty": {
+          "msgid": "pop_captcha_empty",
+          "msg": "1文字以上入力してください"
+        },
+        "pop_captcha_incorrect": {
+          "msgid": "pop_captcha_incorrect",
+          "msg": "もう一度入力してください<br>読み取りづらい場合は一度送信してください"
+        },
+        "weapon_1_type_label": {
+          "msgid": "weapon_1_type_label",
+          "msg": "剣"
+        },
+        "weapon_2_type_label": {
+          "msgid": "weapon_2_type_label",
+          "msg": "短剣"
+        },
+        "weapon_3_type_label": {
+          "msgid": "weapon_3_type_label",
+          "msg": "槍"
+        },
+        "weapon_4_type_label": {
+          "msgid": "weapon_4_type_label",
+          "msg": "斧"
+        },
+        "weapon_5_type_label": {
+          "msgid": "weapon_5_type_label",
+          "msg": "杖"
+        },
+        "weapon_6_type_label": {
+          "msgid": "weapon_6_type_label",
+          "msg": "銃"
+        },
+        "weapon_7_type_label": {
+          "msgid": "weapon_7_type_label",
+          "msg": "格闘"
+        },
+        "weapon_8_type_label": {
+          "msgid": "weapon_8_type_label",
+          "msg": "弓"
+        },
+        "weapon_9_type_label": {
+          "msgid": "weapon_9_type_label",
+          "msg": "楽器"
+        },
+        "weapon_10_type_label": {
+          "msgid": "weapon_10_type_label",
+          "msg": "刀"
+        },
+        "attribute_1_type_label": {
+          "msgid": "attribute_1_type_label",
+          "msg": "火"
+        },
+        "attribute_2_type_label": {
+          "msgid": "attribute_2_type_label",
+          "msg": "水"
+        },
+        "attribute_3_type_label": {
+          "msgid": "attribute_3_type_label",
+          "msg": "土"
+        },
+        "attribute_4_type_label": {
+          "msgid": "attribute_4_type_label",
+          "msg": "風"
+        },
+        "attribute_5_type_label": {
+          "msgid": "attribute_5_type_label",
+          "msg": "光"
+        },
+        "attribute_6_type_label": {
+          "msgid": "attribute_6_type_label",
+          "msg": "闇"
+        },
+        "attribute_0_type_name": {
+          "msgid": "attribute_0_type_name",
+          "msg": "無属性"
+        },
+        "attribute_1_type_name": {
+          "msgid": "attribute_1_type_name",
+          "msg": "火属性"
+        },
+        "attribute_2_type_name": {
+          "msgid": "attribute_2_type_name",
+          "msg": "水属性"
+        },
+        "attribute_3_type_name": {
+          "msgid": "attribute_3_type_name",
+          "msg": "土属性"
+        },
+        "attribute_4_type_name": {
+          "msgid": "attribute_4_type_name",
+          "msg": "風属性"
+        },
+        "attribute_5_type_name": {
+          "msgid": "attribute_5_type_name",
+          "msg": "光属性"
+        },
+        "attribute_6_type_name": {
+          "msgid": "attribute_6_type_name",
+          "msg": "闇属性"
+        },
+        "coaching_grade_1": {
+          "msgid": "coaching_grade_1",
+          "msg": "初段"
+        },
+        "coaching_grade_2": {
+          "msgid": "coaching_grade_2",
+          "msg": "二段"
+        },
+        "coaching_grade_3": {
+          "msgid": "coaching_grade_3",
+          "msg": "三段"
+        },
+        "coaching_grade_4": {
+          "msgid": "coaching_grade_4",
+          "msg": "四段"
+        },
+        "coaching_grade_5": {
+          "msgid": "coaching_grade_5",
+          "msg": "五段"
+        },
+        "coaching_grade_6": {
+          "msgid": "coaching_grade_6",
+          "msg": "六段"
+        },
+        "coaching_grade_7": {
+          "msgid": "coaching_grade_7",
+          "msg": "七段"
+        },
+        "coaching_grade_8": {
+          "msgid": "coaching_grade_8",
+          "msg": "初伝"
+        },
+        "coaching_grade_9": {
+          "msgid": "coaching_grade_9",
+          "msg": "中伝"
+        },
+        "coaching_grade_10": {
+          "msgid": "coaching_grade_10",
+          "msg": "上伝"
+        },
+        "pop_title_event_card_hint": {
+          "msgid": "pop_title_event_card_hint",
+          "msg": "カード×ト×ハント"
+        },
+        "pop_title_event_card_get": {
+          "msgid": "pop_title_event_card_get",
+          "msg": "カード獲得"
+        },
+        "pop_title_event_card_complete": {
+          "msgid": "pop_title_event_card_complete",
+          "msg": "カードコンプリート"
+        },
+        "pop_btn_ok_event_card": {
+          "msgid": "pop_btn_ok_event_card",
+          "msg": "カード×ト×ハントへ"
+        }
+      },
+      "deck_id": 31031,
+      "dungeon_name": "異転律の小世界",
+      "coin_amount": 1483,
+      "back_ground_image_id": "shop1_bg01.png",
+      "character_image_id": "shop1_chara01.png",
+      "comment_list": {
+        "1": [
+          {
+            "comment": "いらっしゃ～い！<br>よかったら見ていってね！",
+            "voice": "voice/solomonis_shop1_01.mp3"
+          },
+          {
+            "comment": "探してるものが<br>見つかるといいね！",
+            "voice": "voice/solomonis_shop1_02.mp3"
+          },
+          {
+            "comment": "自慢の品を<br>取り揃えてるんだ！<br>えっへん！",
+            "voice": "voice/solomonis_shop1_03.mp3"
+          },
+          {
+            "comment": "買わなきゃ損、損！",
+            "voice": "voice/solomonis_shop1_04.mp3"
+          },
+          {
+            "comment": "他の誰かに<br>買われちゃっても<br>しらないよ～？",
+            "voice": "voice/solomonis_shop1_05.mp3"
+          },
+          {
+            "comment": "今よりも安く～！？<br>だめだめ～<br>お店が潰れちゃうよ～！",
+            "voice": "voice/solomonis_shop1_06.mp3"
+          },
+          {
+            "comment": "そんな一生懸命に<br>見つめたら、品物に<br>穴が空いちゃうぞ～",
+            "voice": "voice/solomonis_shop1_07.mp3"
+          }
+        ],
+        "3": [
+          {
+            "comment": "うわぁ～！<br>お客さん、お目が高～い！",
+            "voice": "voice/solomonis_shop1_08.mp3"
+          },
+          {
+            "comment": "ご購入、<br>ありがとうございま～す！",
+            "voice": "voice/solomonis_shop1_09.mp3"
+          },
+          {
+            "comment": "買ったこと、<br>後悔させないからね～！",
+            "voice": "voice/solomonis_shop1_10.mp3"
+          }
+        ],
+        "4": [
+          {
+            "comment": "装備の解放もお手の物だよ～！",
+            "voice": "voice/solomonis_shop1_11.mp3"
+          },
+          {
+            "comment": "これでつよ～くなれるね！",
+            "voice": "voice/solomonis_shop1_12.mp3"
+          }
+        ],
+        "5": [
+          {
+            "comment": "まさかぜ～んぶ<br>買ってくれるなんて<br>びっくりしたよ～！",
+            "voice": "voice/solomonis_shop1_13.mp3"
+          }
+        ]
+      },
+      "is_all_purchased": false,
+      "bgm": "365_solomonis_map2_full.mp3",
+      "anenounce": null,
+      "force_process_ids": []
+    },
+    "display_list": {
+      "138_10": {
+        "id": 16094058,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "138",
+        "registration_number": 0,
+        "created_at": "1775361309",
+        "updated_at": "1775361309",
+        "deleted_at": "0",
+        "image": "138",
+        "seq_id": "110819",
+        "name": "オメガユニット",
+        "name_en": "Ultima Unit",
+        "comment": "幾多の賢人より膨大な叡智が籠められた不思議な小片",
+        "comment_en": "A cryptic fragment infused with the vast wisdom of countless sages.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「神撃、究極の竜ＨＬ」やトレジャーショップにて栄誉の輝きと交換することで手に入ります。",
+        "evo_comment_en": "Get from Empyreal Ascension (Impossible) or at the shop in exchange for prestige pendants.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "22"
+      },
+      "215_10": {
+        "id": 16094079,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "215",
+        "registration_number": 0,
+        "created_at": "1775361456",
+        "updated_at": "1775361456",
+        "deleted_at": "0",
+        "image": "215",
+        "seq_id": "800032",
+        "name": "刻の流砂",
+        "name_en": "Eternity Sand",
+        "comment": "純白の砂が標すは果てなき原始、終なき黄昏。森羅の枷から解き放たれ、ただ滔々と流れ続ける。",
+        "comment_en": "The pure white sand contained within this vessel is a paragon of time unending. Freed from the shackles of temporality, the granules continue to shift back and forth for eternity.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "6"
+        ],
+        "evo_comment": "",
+        "evo_comment_en": "",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "10"
+      },
+      "555_10": {
+        "id": 16094061,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "555",
+        "registration_number": 0,
+        "created_at": "1775361354",
+        "updated_at": "1775361354",
+        "deleted_at": "0",
+        "image": "555",
+        "seq_id": "110880",
+        "name": "漆黒の棘翅",
+        "name_en": "Abyssal Wing",
+        "comment": "裂け、刻め、貫け、穿て。不遜なるもの、その悉く。",
+        "comment_en": "Rend those who fail to revere you. Tear their flesh and bones asunder. Impale their lifeless husks as an example to others.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「バース・オブ・ニューキング」で手に入ります",
+        "evo_comment_en": "Get from Long Live the King.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "13"
+      },
+      "570_10": {
+        "id": 16094063,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "570",
+        "registration_number": 0,
+        "created_at": "1775361357",
+        "updated_at": "1775361357",
+        "deleted_at": "0",
+        "image": "570",
+        "seq_id": "110887",
+        "name": "狡知の魔角",
+        "name_en": "Cunning Devil's Horn",
+        "comment": "果て無き破壊衝動を取り込んだ狡知の角の欠片",
+        "comment_en": "A piece from a devil's horn that contains an infinite lust for destruction.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「狡知の堕天司」で手に入ります",
+        "evo_comment_en": "Get from The Fallen Angel of Cunning.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "6"
+      },
+      "572_10": {
+        "id": 16094067,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "572",
+        "registration_number": 0,
+        "created_at": "1775361374",
+        "updated_at": "1775361374",
+        "deleted_at": "0",
+        "image": "572",
+        "seq_id": "110888",
+        "name": "アルテマメモリ",
+        "name_en": "Ultimate Memory",
+        "comment": "膨大な叡知が記録されているが未だごく一部しか解明することができていない不思議な物体",
+        "comment_en": "A mysterious object said to hold vast stores of knowledge, of which only a fraction has been deciphered so far.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「神撃せし蒼き究極の竜」で手に入ります",
+        "evo_comment_en": "Get from Rage of Super Ultimate Bahamut.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "59"
+      },
+      "574_10": {
+        "id": 16318766,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "574",
+        "registration_number": 0,
+        "created_at": "1782620023",
+        "updated_at": "1782620023",
+        "deleted_at": "0",
+        "image": "574",
+        "seq_id": "110846",
+        "name": "ホルスのアニマ",
+        "name_en": "Horus Anima",
+        "comment": "ホルスの力の結晶",
+        "comment_en": "An orb that possesses the power of Horus.",
+        "location_id": "",
+        "rarity": "3",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「ホルスＨＬ」で手に入ります",
+        "evo_comment_en": "Get from Horus (Impossible).",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "58"
+      },
+      "592_10": {
+        "id": 16094068,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "592",
+        "registration_number": 0,
+        "created_at": "1775361378",
+        "updated_at": "1775361378",
+        "deleted_at": "0",
+        "image": "592",
+        "seq_id": "110895",
+        "name": "極理の結晶",
+        "name_en": "Provenance Crystal",
+        "comment": "朱の楔、碧の楔、金の楔、翠の楔、白の楔、黒の楔、其は釣り合いて空の理となる",
+        "comment_en": "Vermillion, Azure, Gold, Emerald, White, and Black—the six wedges act in equilibrium to form the pillars of the world.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「天元たる六色の理」で手に入ります",
+        "evo_comment_en": "Get from Hexachromatic Hierarch.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "16"
+      },
+      "593_10": {
+        "id": 16094069,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "593",
+        "registration_number": 0,
+        "created_at": "1775361382",
+        "updated_at": "1775361382",
+        "deleted_at": "0",
+        "image": "593",
+        "seq_id": "110896",
+        "name": "終末を齎す黒羽",
+        "name_en": "Apocalyptic Black Feather",
+        "comment": "ルシファーの黒翼から抜け落ちた、絶大なる力を纏ったおぞましくも美しい羽根",
+        "comment_en": "A dreadful yet gorgeous feather containing tremendous power, shed by Lucilius.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「ダーク・ラプチャー・ゼロ」で手に入ります",
+        "evo_comment_en": "Get from Dark Rapture Zero.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "34"
+      },
+      "613_10": {
+        "id": 16094070,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "613",
+        "registration_number": 0,
+        "created_at": "1775361391",
+        "updated_at": "1775361391",
+        "deleted_at": "0",
+        "image": "613",
+        "seq_id": "110894",
+        "name": "武極の指南書",
+        "name_en": "Manual of Martial Mastery",
+        "comment": "あらゆる武器の扱いに長けた熟練の騎士が執筆したと言われる書物。まだ見ぬ島を目指す騎空士たちに向けた、武芸の心得が書き綴られている。",
+        "comment_en": "A manual written by a knight said to have mastered every blade. It contains martial wisdom for skyfarers who would dare to venture into the vast unknown.",
+        "location_id": "",
+        "rarity": "3",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「武極の試練」で手に入ります",
+        "evo_comment_en": "Get from Martial Mastery Trial.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "269"
+      },
+      "615_10": {
+        "id": 16094071,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "615",
+        "registration_number": 0,
+        "created_at": "1775361394",
+        "updated_at": "1775361394",
+        "deleted_at": "0",
+        "image": "615",
+        "seq_id": "110894",
+        "name": "魔星の指南書",
+        "name_en": "Manual of Esoteric Mastery",
+        "comment": "あらゆる魔法の扱いに長けた叡智の魔女が執筆したと言われる書物。まだ見ぬ島を目指す騎空士たちに向けた、魔導の心得が書き綴られている。",
+        "comment_en": "A manual written by a witch said to have mastered every spell. It contains esoteric wisdom for skyfarers who would dare to venture into the vast unknown.",
+        "location_id": "",
+        "rarity": "3",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「魔星の試練」で手に入ります",
+        "evo_comment_en": "Get from Esoteric Mastery Trial.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "176"
+      },
+      "617_10": {
+        "id": 16094072,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "617",
+        "registration_number": 0,
+        "created_at": "1775361399",
+        "updated_at": "1775361399",
+        "deleted_at": "0",
+        "image": "617",
+        "seq_id": "110894",
+        "name": "神匠の指南書",
+        "name_en": "Manual of Virtuosic Mastery",
+        "comment": "あらゆる得物の扱いに長けた老練の曲芸師が執筆したと言われる書物。まだ見ぬ島を目指す騎空士たちに向けた、技芸の心得が書き綴られている。",
+        "comment_en": "A manual written by an acrobat said to have mastered every performing art. It contains wisdom of the arts for skyfarers who would dare to venture into the vast unknown.",
+        "location_id": "",
+        "rarity": "3",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「神匠の試練」で手に入ります",
+        "evo_comment_en": "Get from Virtuosic Mastery Trial.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "62"
+      },
+      "619_10": {
+        "id": 16094075,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "619",
+        "registration_number": 0,
+        "created_at": "1775361423",
+        "updated_at": "1775361423",
+        "deleted_at": "0",
+        "image": "619",
+        "seq_id": "110910",
+        "name": "ヴェルサシアの角",
+        "name_en": "Horn of Versusia",
+        "comment": "全てを破壊する力を秘めた、ヴェルサシア・ジェネシスの角",
+        "comment_en": "A horn from the head of Versusia Genesis which holds the power to destroy all.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「顕現せし破壊の化身」で手に入ります",
+        "evo_comment_en": "Get from Destruction Incarnate.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "358"
+      },
+      "620_10": {
+        "id": 16094076,
+        "user_id": "0",
+        "item_kind_id": "10",
+        "item_id": "620",
+        "registration_number": 0,
+        "created_at": "1775361427",
+        "updated_at": "1775361427",
+        "deleted_at": "0",
+        "image": "620",
+        "seq_id": "110911",
+        "name": "輪廻の雷炎",
+        "name_en": "Cyclic Thunderflame",
+        "comment": "黒雷が全てを破壊し、蒼き炎は再生を齎す。空の世界の進化を促す力の小片",
+        "comment_en": "Black lightning destroys all, while blue flame brings forth rebirth. A fragment of power that drives the Sky Realm's evolution.",
+        "location_id": "",
+        "rarity": "4",
+        "category_type": [
+          "0"
+        ],
+        "evo_comment": "マルチバトル「顕現せし破壊の化身」で手に入ります",
+        "evo_comment_en": "Get from Destruction Incarnate.",
+        "open_week": "",
+        "sell_flag": "",
+        "price": "",
+        "disable": "",
+        "range": "",
+        "article_kind": "",
+        "amount": "",
+        "unique_article_id": "",
+        "unit": "",
+        "unit_en": "",
+        "start_date": "",
+        "number": "88"
+      }
+    }
+  }
+}

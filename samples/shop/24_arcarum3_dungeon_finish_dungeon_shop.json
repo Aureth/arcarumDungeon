@@ -1,0 +1,16 @@
+{
+  "t": "2026-07-24T04:45:03.815Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/finish_dungeon_shop",
+  "query": {
+    "_": "1784868303815",
+    "t": "1784868303815",
+    "uid": "0"
+  },
+  "request": {
+    "{\"special_token\":null}": ""
+  },
+  "response": {
+    "success": true
+  }
+}

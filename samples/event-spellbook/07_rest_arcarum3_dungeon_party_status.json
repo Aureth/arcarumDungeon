@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "t": "2026-07-25T03:33:13.503Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/party_status",
+    "request": null,
+    "response_keys": "list"
+  },
+  "response": [
+    {
+      "attribute": 3,
+      "image_id": "340001_ax_1_01",
+      "max_hp": 23976,
+      "hp": "16783",
+      "is_pc": true,
+      "user_npc_id": null
+    },
+    {
+      "attribute": 3,
+      "image_id": "3710254000_01",
+      "max_hp": 16770,
+      "hp": "11739",
+      "is_pc": false,
+      "user_npc_id": 213503615
+    },
+    {
+      "attribute": 3,
+      "image_id": "3040630000_02",
+      "max_hp": 15416,
+      "hp": "10791",
+      "is_pc": false,
+      "user_npc_id": 241922318
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+﻿{
+    "t":  "2026-07-24T10:00:19.636Z",
+    "method":  "POST",
+    "path":  "/rest/skyscope/complete_mission",
+    "status":  200,
+    "mimeType":  "application/json",
+    "request":  "{\"special_token\":null,\"timing_id\":19}",
+    "response":  {
+                     "mission_list":  [
+
+                                      ],
+                     "reward_list":  {
+                                         "renown_pendant":  [
+
+                                                            ],
+                                         "prestige_pendant":  [
+
+                                                              ],
+                                         "rewards":  [
+
+                                                     ],
+                                         "profile_rewards":  [
+
+                                                             ],
+                                         "add_rank_exp":  [
+
+                                                          ],
+                                         "job_exp":  [
+
+                                                     ]
+                                     },
+                     "rank_up_info":  [
+
+                                      ],
+                     "job_levelup_info":  [
+
+                                          ],
+                     "usable_zenith_type":  [
+
+                                            ],
+                     "grade_up_info":  [
+
+                                       ],
+                     "needs_update_present":  false
+                 }
+}

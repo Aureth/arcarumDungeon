@@ -1,0 +1,237 @@
+{
+    "source":  "fkc.har",
+    "url_path":  "/arcarum3/dungeon/content/index/0",
+    "current_node_id":  30,
+    "map_id":  4,
+    "total_turn":  29,
+    "is_shop_progress":  false,
+    "node_list_count":  154,
+    "special_incident_counts_4_to_8":  {
+                                           "7":  0,
+                                           "4":  1,
+                                           "6":  0,
+                                           "5":  3,
+                                           "8":  1
+                                       },
+    "special_incident_id_5_6_7_counts":  {
+                                             "5":  3,
+                                             "6":  0,
+                                             "7":  0
+                                         },
+    "hint":  {
+                 "text":  "回復マスに立ち寄り\u003cbr\u003e戦闘不能になった味方を\u003cbr\u003e復活させよう！",
+                 "target_node_types":  [
+                                           7
+                                       ]
+             },
+    "node_icon_info":  [
+                           {
+                               "node_type":  2,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "戦闘",
+                               "text":  "敵が出現するマス"
+                           },
+                           {
+                               "node_type":  3,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "強敵",
+                               "text":  "戦闘マスよりも\u003cbr\u003e強い敵が出現するマス"
+                           },
+                           {
+                               "node_type":  11,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "超強敵",
+                               "text":  "強敵よりも更に強い\u003cbr\u003e敵が出現するマス"
+                           },
+                           {
+                               "node_type":  4,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "君臨者",
+                               "text":  "特定のエリアに\u003cbr\u003e君臨する恐るべき\u003cbr\u003e強さの敵が出現するマス"
+                           },
+                           {
+                               "node_type":  1,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "ボス",
+                               "text":  "探索の目的となる\u003cbr\u003eボスが出現するマス\u003cbr\u003eボスバトルは\u003cbr\u003e撤退できません"
+                           },
+                           {
+                               "node_type":  6,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "宝箱",
+                               "text":  "導本効果を1つ選択して\u003cbr\u003e入手するマス"
+                           },
+                           {
+                               "node_type":  5,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "イベント",
+                               "text":  "ランダムなイベントが\u003cbr\u003e発生するマス\u003cbr\u003eイベントマスで発生する\u003cbr\u003eバトルは撤退できません"
+                           },
+                           {
+                               "node_type":  9,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "転移",
+                               "text":  "もう1つの転移マスに\u003cbr\u003e移動できるマス"
+                           },
+                           {
+                               "node_type":  8,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "ショップ",
+                               "text":  "セフィラコインで\u003cbr\u003e買い物ができるマス"
+                           },
+                           {
+                               "node_type":  7,
+                               "special_incident_ids":  [
+
+                                                        ],
+                               "name":  "回復",
+                               "text":  "味方全体のHPを\u003cbr\u003e30%回復し、\u003cbr\u003e戦闘不能の味方を\u003cbr\u003e復活させるマス"
+                           },
+                           {
+                               "node_type":  10,
+                               "special_incident_ids":  [
+                                                            "2",
+                                                            "3"
+                                                        ],
+                               "name":  "狂信者",
+                               "text":  "邪教祖を崇める敵が\u003cbr\u003e出現するマス"
+                           },
+                           {
+                               "node_type":  10,
+                               "special_incident_ids":  [
+                                                            "1"
+                                                        ],
+                               "name":  "邪教祖",
+                               "text":  "狂信者が存在するほど\u003cbr\u003e強くなる敵が\u003cbr\u003e出現するマス"
+                           },
+                           {
+                               "node_type":  10,
+                               "special_incident_ids":  [
+                                                            "8"
+                                                        ],
+                               "name":  "浮遊城の研究者",
+                               "text":  "浮遊城の研究者が\u003cbr\u003e出現するマス"
+                           },
+                           {
+                               "node_type":  10,
+                               "special_incident_ids":  [
+                                                            "5",
+                                                            "6",
+                                                            "7"
+                                                        ],
+                               "name":  "浮遊城への転移",
+                               "text":  "複数ある中のいずれかが\u003cbr\u003e浮遊城へと繋がるマス"
+                           },
+                           {
+                               "node_type":  10,
+                               "special_incident_ids":  [
+                                                            "4",
+                                                            "9",
+                                                            "10",
+                                                            "11",
+                                                            "12",
+                                                            "13",
+                                                            "14",
+                                                            "15",
+                                                            "16",
+                                                            "17",
+                                                            "18"
+                                                        ],
+                               "name":  "特殊イベント",
+                               "text":  "その場所に対応した\u003cbr\u003e特定のイベントが\u003cbr\u003e発生するマス"
+                           }
+                       ],
+    "special_nodes":  [
+                          {
+                              "node_id":  16,
+                              "node_type":  10,
+                              "display_type":  null,
+                              "special_incident_id":  4,
+                              "is_visited":  false,
+                              "position_x":  223,
+                              "position_y":  1472,
+                              "adjacent_field":  "adjacent_node_ids",
+                              "adjacent_node_ids":  [
+
+                                                    ]
+                          },
+                          {
+                              "node_id":  54,
+                              "node_type":  0,
+                              "display_type":  null,
+                              "special_incident_id":  5,
+                              "is_visited":  false,
+                              "position_x":  1062,
+                              "position_y":  409,
+                              "adjacent_field":  "adjacent_node_ids",
+                              "adjacent_node_ids":  [
+                                                        46,
+                                                        57
+                                                    ]
+                          },
+                          {
+                              "node_id":  66,
+                              "node_type":  10,
+                              "display_type":  null,
+                              "special_incident_id":  5,
+                              "is_visited":  false,
+                              "position_x":  1335,
+                              "position_y":  335,
+                              "adjacent_field":  "adjacent_node_ids",
+                              "adjacent_node_ids":  [
+                                                        11,
+                                                        21,
+                                                        44
+                                                    ]
+                          },
+                          {
+                              "node_id":  115,
+                              "node_type":  0,
+                              "display_type":  null,
+                              "special_incident_id":  8,
+                              "is_visited":  true,
+                              "position_x":  1098,
+                              "position_y":  1390,
+                              "adjacent_field":  "adjacent_node_ids",
+                              "adjacent_node_ids":  [
+                                                        29,
+                                                        111,
+                                                        119
+                                                    ]
+                          },
+                          {
+                              "node_id":  143,
+                              "node_type":  0,
+                              "display_type":  null,
+                              "special_incident_id":  5,
+                              "is_visited":  false,
+                              "position_x":  2376,
+                              "position_y":  1036,
+                              "adjacent_field":  "adjacent_node_ids",
+                              "adjacent_node_ids":  [
+                                                        33,
+                                                        141,
+                                                        145
+                                                    ]
+                          }
+                      ],
+    "findings_note":  "Only one content/index/0 capture in HAR. sid 5 appears on both node_type 10 and node_type 0. No sid 6/7 nodes on this map snapshot. No dungeon_shop_lineup XHR in HAR."
+}

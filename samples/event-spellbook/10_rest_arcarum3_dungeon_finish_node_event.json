@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "t": "2026-07-25T03:34:38.821Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/finish_node_event",
+    "request": {
+      "special_token": null
+    },
+    "response_keys": [
+      "node_type",
+      "dungeon_status",
+      "is_delete_node",
+      "is_visited_node",
+      "miasma_info",
+      "special_incident_appearance_info",
+      "hint",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  "response": {
+    "node_type": 0,
+    "dungeon_status": 2,
+    "is_delete_node": true,
+    "is_visited_node": true,
+    "miasma_info": {
+      "before": {
+        "is_miasmic": false,
+        "step": null,
+        "miasma_stop_countdown": null,
+        "level": null,
+        "status": null,
+        "cjs_name": "",
+        "bgm": "364_solomonis_map1_full.mp3",
+        "base_pattern_id": null,
+        "pattern_id": null,
+        "center_node_id": null,
+        "center_position_x": null,
+        "center_position_y": null
+      },
+      "after": {
+        "is_miasmic": false,
+        "step": null,
+        "miasma_stop_countdown": null,
+        "level": null,
+        "status": null,
+        "cjs_name": "",
+        "bgm": "364_solomonis_map1_full.mp3",
+        "base_pattern_id": null,
+        "pattern_id": null,
+        "center_node_id": null,
+        "center_position_x": null,
+        "center_position_y": null
+      },
+      "shrink_node_ids": []
+    },
+    "special_incident_appearance_info": [],
+    "hint": {
+      "text": "戦闘・イベント・宝箱マス<br>で導本効果を獲得しよう！",
+      "target_node_types": [
+        2,
+        5,
+        6
+      ]
+    },
+    "total_turn": 4,
+    "tutorial_info": {
+      "start_tutorial_id": null,
+      "select_id": null,
+      "message_list": [],
+      "mission": null,
+      "step": null
+    }
+  }
+}

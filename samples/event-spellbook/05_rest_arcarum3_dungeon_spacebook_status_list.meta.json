@@ -1,0 +1,9 @@
+{
+  "t": "2026-07-25T03:32:54.005Z",
+  "method": "GET",
+  "path": "/rest/arcarum3/dungeon/spacebook_status_list",
+  "request": null,
+  "response_keys": [
+    "status_list"
+  ]
+}

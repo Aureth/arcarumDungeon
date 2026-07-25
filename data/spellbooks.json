@@ -1,0 +1,287 @@
+[
+  {
+    "statusId": 116,
+    "name": "味方全体がターン終了時、自分にランダムな弱体効果",
+    "rarity": 99,
+    "iconCategory": 4,
+    "iconType": 501,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "moveproceed.har:/rest/arcarum3/dungeon/proceed_node_event_unlock_weapon"
+    ],
+    "firstSeenAt": 1784952201667,
+    "lastSeenAt": 1784952201667,
+    "seenCount": 1
+  },
+  {
+    "statusId": 88,
+    "name": "得意武器に「剣」「短剣」「槍」「斧」「杖」のいずれかが含まれるキャラに自属性追撃効果(50%)/弱点属性追撃効果(50%)",
+    "comment": "得意武器に「剣」「短剣」「槍」「斧」「杖」のいずれかが含まれるキャラに自属性追撃効果(50%)/弱点属性追撃効果(50%)",
+    "rarity": 3,
+    "iconCategory": 1,
+    "iconType": 401,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": 2,
+    "targetParam": "1_2_3_4_5",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/shop/05_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/12_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/14_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/16_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/18_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/canonical_lineup_book.json",
+      "samples/shop/canonical_lineup_book_after_buys.json"
+    ],
+    "firstSeenAt": 1784952201630,
+    "lastSeenAt": 1784952201632,
+    "seenCount": 7
+  },
+  {
+    "statusId": 89,
+    "name": "得意武器に「銃」「格闘」「弓」「楽器」「刀」のいずれかが含まれるキャラに自属性奥義追撃効果(50%)/弱点属性奥義追撃効果(50%)",
+    "rarity": 3,
+    "iconCategory": 1,
+    "iconType": 401,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": 2,
+    "targetParam": "6_7_8_9_10",
+    "displayAilmentId": null,
+    "sources": [
+      "quest.har:/rest/arcarum3/dungeon/proceed_node_event"
+    ],
+    "firstSeenAt": 1784952201881,
+    "lastSeenAt": 1784952201881,
+    "seenCount": 1
+  },
+  {
+    "statusId": 20,
+    "name": "通常攻撃の与ダメージUP(30%)",
+    "rarity": 2,
+    "iconCategory": 1,
+    "iconType": 311,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/fkc-t/02_rest_arcarum3_dungeon_proceed_node_event.json"
+    ],
+    "firstSeenAt": 1784952201628,
+    "lastSeenAt": 1784952201628,
+    "seenCount": 1
+  },
+  {
+    "statusId": 23,
+    "name": "チェイン与ダメージUP(100%)",
+    "rarity": 2,
+    "iconCategory": 1,
+    "iconType": 314,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "quest.har:/rest/arcarum3/dungeon/proceed_node_event"
+    ],
+    "firstSeenAt": 1784952201881,
+    "lastSeenAt": 1784952201881,
+    "seenCount": 1
+  },
+  {
+    "statusId": 31,
+    "name": "敵の属性に関わらず弱点をつく(重複不可)",
+    "rarity": 2,
+    "iconCategory": 1,
+    "iconType": 401,
+    "isDuplicationPossible": 0,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/event-spellbook/05_rest_arcarum3_dungeon_spacebook_status_list.json",
+      "event.har:/rest/arcarum3/dungeon/spacebook_status_list"
+    ],
+    "firstSeenAt": 1784952201625,
+    "lastSeenAt": 1784952201650,
+    "seenCount": 2
+  },
+  {
+    "statusId": 44,
+    "name": "バトル開始時、味方全体にディスペルガード効果(1回)/弱体効果無効(1回)(重複不可)",
+    "rarity": 2,
+    "iconCategory": 2,
+    "iconType": 103,
+    "isDuplicationPossible": 0,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "quest.har:/rest/arcarum3/dungeon/proceed_node_event"
+    ],
+    "firstSeenAt": 1784952201881,
+    "lastSeenAt": 1784952201881,
+    "seenCount": 1
+  },
+  {
+    "statusId": 47,
+    "name": "味方全体がアビリティ使用時、そのアビリティの使用間隔に応じて自分の与ダメージUP(最大50%)(重複不可)",
+    "rarity": 2,
+    "iconCategory": 1,
+    "iconType": 401,
+    "isDuplicationPossible": 0,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/event-spellbook/06_rest_arcarum3_dungeon_proceed_node_event_spacebook_status_change.json",
+      "event.har:/rest/arcarum3/dungeon/proceed_node_event_spacebook_status_change"
+    ],
+    "firstSeenAt": 1784952201625,
+    "lastSeenAt": 1784952201650,
+    "seenCount": 2
+  },
+  {
+    "statusId": 55,
+    "name": "次に獲得する呪われた導本効果を打ち消す(残り1/1回)",
+    "rarity": 2,
+    "iconCategory": 3,
+    "iconType": 401,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/fkc-t/02_rest_arcarum3_dungeon_proceed_node_event.json"
+    ],
+    "firstSeenAt": 1784952201628,
+    "lastSeenAt": 1784952201628,
+    "seenCount": 1
+  },
+  {
+    "statusId": 60,
+    "name": "パーティメンバーの種族に全ての種族を追加する(重複不可)",
+    "rarity": 2,
+    "iconCategory": 3,
+    "iconType": 401,
+    "isDuplicationPossible": 0,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/fkc-t/02_rest_arcarum3_dungeon_proceed_node_event.json"
+    ],
+    "firstSeenAt": 1784952201628,
+    "lastSeenAt": 1784952201628,
+    "seenCount": 1
+  },
+  {
+    "statusId": 2,
+    "name": "連続攻撃確率UP(20%)",
+    "rarity": 1,
+    "iconCategory": 1,
+    "iconType": 2,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/event-spellbook/05_rest_arcarum3_dungeon_spacebook_status_list.json",
+      "samples/event-spellbook/06_rest_arcarum3_dungeon_proceed_node_event_spacebook_status_change.json",
+      "event.har:/rest/arcarum3/dungeon/spacebook_status_list",
+      "event.har:/rest/arcarum3/dungeon/proceed_node_event_spacebook_status_change"
+    ],
+    "firstSeenAt": 1784952201625,
+    "lastSeenAt": 1784952201650,
+    "seenCount": 4
+  },
+  {
+    "statusId": 4,
+    "name": "奥義ダメージUP(20%)/奥義ダメージ上限UP(10%)",
+    "comment": "奥義ダメージUP(20%)/奥義ダメージ上限UP(10%)",
+    "rarity": 1,
+    "iconCategory": 1,
+    "iconType": 305,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/shop/05_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/12_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/14_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/16_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/18_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/canonical_lineup_book.json",
+      "samples/shop/canonical_lineup_book_after_buys.json"
+    ],
+    "firstSeenAt": 1784952201630,
+    "lastSeenAt": 1784952201632,
+    "seenCount": 7
+  },
+  {
+    "statusId": 6,
+    "name": "奥義ダメージ特殊上限UP(10%)",
+    "comment": "奥義ダメージ特殊上限UP(10%)",
+    "rarity": 1,
+    "iconCategory": 1,
+    "iconType": 305,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/shop/05_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/12_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/14_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/16_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/18_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/canonical_lineup_book.json",
+      "samples/shop/canonical_lineup_book_after_buys.json"
+    ],
+    "firstSeenAt": 1784952201630,
+    "lastSeenAt": 1784952201632,
+    "seenCount": 7
+  },
+  {
+    "statusId": 15,
+    "name": "回復性能UP(20%)",
+    "comment": "回復性能UP(20%)",
+    "rarity": 1,
+    "iconCategory": 2,
+    "iconType": 202,
+    "isDuplicationPossible": 1,
+    "deckCondition": 0,
+    "targetType": null,
+    "targetParam": "",
+    "displayAilmentId": null,
+    "sources": [
+      "samples/shop/05_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/12_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/14_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/16_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/18_dungeon_dungeon_shop_lineup_1.json",
+      "samples/shop/canonical_lineup_book.json",
+      "samples/shop/canonical_lineup_book_after_buys.json"
+    ],
+    "firstSeenAt": 1784952201630,
+    "lastSeenAt": 1784952201632,
+    "seenCount": 7
+  }
+]

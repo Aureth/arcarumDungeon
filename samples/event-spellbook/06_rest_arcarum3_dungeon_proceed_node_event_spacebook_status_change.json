@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "t": "2026-07-25T03:33:11.504Z",
+    "method": "POST",
+    "path": "/rest/arcarum3/dungeon/proceed_node_event_spacebook_status_change",
+    "request": {
+      "special_token": null,
+      "user_status_ids": [
+        10228117
+      ]
+    },
+    "response_keys": [
+      "node_type",
+      "dungeon_status",
+      "miasma_info",
+      "action_scenario_list",
+      "total_turn",
+      "tutorial_info"
+    ]
+  },
+  "response": {
+    "node_type": 5,
+    "dungeon_status": 8,
+    "miasma_info": {
+      "before": {
+        "is_miasmic": false,
+        "step": null,
+        "miasma_stop_countdown": null,
+        "level": null,
+        "status": null,
+        "cjs_name": "",
+        "bgm": "364_solomonis_map1_full.mp3",
+        "base_pattern_id": null,
+        "pattern_id": null,
+        "center_node_id": null,
+        "center_position_x": null,
+        "center_position_y": null
+      },
+      "after": {
+        "is_miasmic": false,
+        "step": null,
+        "miasma_stop_countdown": null,
+        "level": null,
+        "status": null,
+        "cjs_name": "",
+        "bgm": "364_solomonis_map1_full.mp3",
+        "base_pattern_id": null,
+        "pattern_id": null,
+        "center_node_id": null,
+        "center_position_x": null,
+        "center_position_y": null
+      },
+      "shrink_node_ids": []
+    },
+    "action_scenario_list": [
+      {
+        "scenario_type": 1,
+        "text": "",
+        "image": "event_121.jpg",
+        "character": "",
+        "se": "",
+        "is_quest_check": false,
+        "is_auto_advance": false
+      },
+      {
+        "scenario_type": 3,
+        "action_type": 402,
+        "status_list": [
+          {
+            "status_id": 2,
+            "icon_category": 1,
+            "icon_type": 2,
+            "rarity": 1,
+            "is_duplication_possible": 1,
+            "deck_condition": 0,
+            "target_type": null,
+            "target_param": "",
+            "display_ailment_id": null,
+            "name": "連続攻撃確率UP(20%)"
+          }
+        ]
+      },
+      {
+        "scenario_type": 3,
+        "action_type": 400,
+        "status_list": [
+          {
+            "status_id": 47,
+            "icon_category": 1,
+            "icon_type": 401,
+            "rarity": 2,
+            "is_duplication_possible": 0,
+            "deck_condition": 0,
+            "target_type": null,
+            "target_param": "",
+            "display_ailment_id": null,
+            "name": "味方全体がアビリティ使用時、そのアビリティの@@使用間隔に応じて自分の与ダメージUP(最大50%)@@(重複不可)"
+          }
+        ]
+      },
+      {
+        "scenario_type": 1,
+        "text": "",
+        "image": "event_121.jpg",
+        "character": "",
+        "se": "",
+        "is_quest_check": false,
+        "is_auto_advance": false
+      },
+      {
+        "scenario_type": 1,
+        "text": "長崎烏鴉はそっと花へと手を伸ばす。<br>花は導本を包み込み、しばらく揺らめいた。<br>やがて解き放たれた導本を手に取ると、<br>それは先ほどまでとは異なる気配を帯びていた。",
+        "image": "event_121.jpg",
+        "character": "",
+        "se": "",
+        "is_quest_check": false,
+        "is_auto_advance": false
+      }
+    ],
+    "total_turn": 4,
+    "tutorial_info": {
+      "start_tutorial_id": null,
+      "select_id": null,
+      "message_list": [],
+      "mission": null,
+      "step": null
+    }
+  }
+}

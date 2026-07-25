@@ -1,0 +1,7 @@
+{
+  "t": "2026-07-25T03:33:13.503Z",
+  "method": "GET",
+  "path": "/rest/arcarum3/dungeon/party_status",
+  "request": null,
+  "response_keys": "list"
+}

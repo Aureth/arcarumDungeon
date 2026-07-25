@@ -1,0 +1,17 @@
+{
+  "t": "2026-07-25T03:32:53.410Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/incident_choose",
+  "request": {
+    "special_token": null,
+    "choice_id": 10310101
+  },
+  "response_keys": [
+    "node_type",
+    "dungeon_status",
+    "miasma_info",
+    "action_scenario_list",
+    "total_turn",
+    "tutorial_info"
+  ]
+}

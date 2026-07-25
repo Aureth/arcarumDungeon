@@ -1,0 +1,19 @@
+{
+  "t": "2026-07-25T03:33:11.504Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/proceed_node_event_spacebook_status_change",
+  "request": {
+    "special_token": null,
+    "user_status_ids": [
+      10228117
+    ]
+  },
+  "response_keys": [
+    "node_type",
+    "dungeon_status",
+    "miasma_info",
+    "action_scenario_list",
+    "total_turn",
+    "tutorial_info"
+  ]
+}

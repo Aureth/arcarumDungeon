@@ -1,0 +1,285 @@
+{
+  "t": "2026-07-24T04:44:53.485Z",
+  "method": "POST",
+  "path": "/rest/arcarum3/dungeon/proceed_node_event",
+  "query": {
+    "_": "1784868293484",
+    "t": "1784868293484",
+    "uid": "0"
+  },
+  "request": {
+    "{\"special_token\":null}": ""
+  },
+  "response": {
+    "node_type": 8,
+    "dungeon_status": 3,
+    "miasma_info": {
+      "before": {
+        "is_miasmic": true,
+        "step": 10,
+        "miasma_stop_countdown": 18,
+        "level": 1,
+        "status": 1,
+        "cjs_name": "miasmaarea",
+        "bgm": "365_solomonis_map2_full.mp3",
+        "base_pattern_id": 4,
+        "pattern_id": 1,
+        "center_node_id": null,
+        "center_position_x": 1994,
+        "center_position_y": 1132
+      },
+      "after": {
+        "is_miasmic": true,
+        "step": 10,
+        "miasma_stop_countdown": 18,
+        "level": 1,
+        "status": 1,
+        "cjs_name": "miasmaarea",
+        "bgm": "365_solomonis_map2_full.mp3",
+        "base_pattern_id": 4,
+        "pattern_id": 1,
+        "center_node_id": null,
+        "center_position_x": 1994,
+        "center_position_y": 1132
+      },
+      "shrink_node_ids": []
+    },
+    "action_scenario_list": [
+      {
+        "scenario_type": 3,
+        "action_type": 201,
+        "candidate_num": 0,
+        "select_num_min": 1,
+        "select_num_max": 0,
+        "deck_summon": {
+          "skin_summon_id": null,
+          "skin_summon_is_mypage": false,
+          "skin_summon_pose": null,
+          "summons": {
+            "1": {
+              "param": {
+                "id": "1315045443",
+                "image_id": "2040392000",
+                "level": "150",
+                "attack": "2965",
+                "hp": "1236",
+                "quality": "0",
+                "evolution_flag": "0",
+                "evolution": "4",
+                "is_mypage": false
+              },
+              "master": {
+                "id": "2040392000",
+                "name": "ツチノコ",
+                "attribute": "3",
+                "rarity": "4"
+              },
+              "skill": {
+                "id": "20426",
+                "comment": "土属性攻撃力が130%UP/バトル開始時にパーティの奥義ゲージ30%UP/バトル終了時にツチノコに遭遇することがある",
+                "name": "ツチノコ見聞録"
+              },
+              "sub_skill": {
+                "id": "427",
+                "comment": "バトル終了時にツチノコに遭遇することがある",
+                "name": "ツチノコ見聞録"
+              },
+              "is_position_locked": false
+            },
+            "2": {
+              "param": {
+                "id": "1315721096",
+                "image_id": "2040205000",
+                "level": "150",
+                "attack": "3485",
+                "hp": "1334",
+                "quality": "99",
+                "evolution_flag": "0",
+                "evolution": "4",
+                "is_mypage": false
+              },
+              "master": {
+                "id": "2040205000",
+                "name": "ゴッドガード・ブローディア",
+                "attribute": "3",
+                "rarity": "4"
+              },
+              "skill": {
+                "id": "20237",
+                "comment": "土属性攻撃力が160%UP",
+                "name": "ゴッドガード・ブローディアの加護"
+              },
+              "sub_skill": null,
+              "is_position_locked": false
+            },
+            "3": {
+              "param": {
+                "id": "1315045463",
+                "image_id": "2040203000",
+                "level": "150",
+                "attack": "3589",
+                "hp": "1299",
+                "quality": "99",
+                "evolution_flag": "0",
+                "evolution": "4",
+                "is_mypage": false
+              },
+              "master": {
+                "id": "2040203000",
+                "name": "ウリエル",
+                "attribute": "3",
+                "rarity": "4"
+              },
+              "skill": {
+                "id": "20312",
+                "comment": "土属性攻撃力が140%UP",
+                "name": "ウリエルの加護"
+              },
+              "sub_skill": {
+                "id": "20313",
+                "comment": "土属性キャラのダメージ上限15%UP",
+                "name": "ウリエルの加護"
+              },
+              "is_position_locked": false
+            },
+            "4": {
+              "param": {
+                "id": "1315045417",
+                "image_id": "2040084000_04",
+                "level": "250",
+                "attack": "4066",
+                "hp": "1799",
+                "quality": "99",
+                "evolution_flag": "0",
+                "evolution": "6",
+                "is_mypage": true
+              },
+              "master": {
+                "id": "2040084000",
+                "name": "ティターン",
+                "attribute": "3",
+                "rarity": "4"
+              },
+              "skill": {
+                "id": "120152",
+                "comment": "スキル「土」「大地」「地裂」の効果が170%UP<br>◆メイン召喚石に装備時、土属性攻撃力が30%UP",
+                "name": "ティターンの加護"
+              },
+              "sub_skill": {
+                "id": "110490",
+                "comment": "土属性キャラの土属性攻撃力が20%UP/HP20%UP",
+                "name": "ティターンの加護"
+              },
+              "is_position_locked": true
+            },
+            "5": {
+              "param": {
+                "id": "1389537487",
+                "image_id": "2040425000",
+                "level": "150",
+                "attack": "3442",
+                "hp": "1239",
+                "quality": "99",
+                "evolution_flag": "0",
+                "evolution": "4",
+                "is_mypage": true
+              },
+              "master": {
+                "id": "2040425000",
+                "name": "トリプルゼロ",
+                "attribute": "5",
+                "rarity": "4"
+              },
+              "skill": {
+                "id": "20484",
+                "comment": "全属性攻撃力が120%UP/バトル開始時、主人公に約束の羽を12枚追加<br>◆約束の羽の枚数に応じて主人公の攻撃UP/防御UP/12枚のときバトルメンバーの与ダメージUP",
+                "name": "相克の十二枚羽"
+              },
+              "sub_skill": {
+                "id": "20485",
+                "comment": "主人公がアビリティ使用時と奥義発動時、主人公に約束の羽を2枚追加(最大12)<br>◆約束の羽の枚数に応じて主人公の攻撃UP/防御UP/12枚のときバトルメンバーの与ダメージUP",
+                "name": "相克の十二枚羽"
+              },
+              "is_position_locked": true
+            }
+          },
+          "summons_attack": 10039,
+          "summons_hp": 3869,
+          "sub_summons": {
+            "1": {
+              "param": {
+                "id": "1315045475",
+                "image_id": "2040065000_02",
+                "level": "200",
+                "attack": "3378",
+                "hp": "1435",
+                "quality": "0",
+                "evolution_flag": "0",
+                "evolution": "5",
+                "is_mypage": true
+              },
+              "master": {
+                "id": "2040065000",
+                "name": "ジ・オーダー・グランデ",
+                "attribute": "5",
+                "rarity": "4"
+              },
+              "skill": {
+                "id": "30142",
+                "comment": "<div class=prt-text-small>バトルメンバーの得意武器の種類が多いほど攻撃力UP(最大200%)/防御力UP(最大50%)<br>◆バトルメンバーの得意武器が5種以上のときバトル開始時にパーティの奥義ゲージ10%UP/主人公に蒼穹の刃効果</div>",
+                "name": "ジ・オーダー・グランデの加護"
+              },
+              "sub_skill": {
+                "id": "30380",
+                "comment": "無属性の敵に対して与ダメージ10%UP",
+                "name": "ジ・オーダー・グランデの加護"
+              },
+              "is_position_locked": true
+            },
+            "2": {
+              "param": {
+                "id": "1375011634",
+                "image_id": "2040401000",
+                "level": "150",
+                "attack": "3407",
+                "hp": "1275",
+                "quality": "99",
+                "evolution_flag": "0",
+                "evolution": "4",
+                "is_mypage": false
+              },
+              "master": {
+                "id": "2040401000",
+                "name": "ガレヲン",
+                "attribute": "3",
+                "rarity": "4"
+              },
+              "skill": {
+                "id": "20437",
+                "comment": "土属性攻撃力が140%UP",
+                "name": "ガレヲンの加護"
+              },
+              "sub_skill": {
+                "id": "20438",
+                "comment": "スキル「土」「大地」「地裂」の効果が40%UP",
+                "name": "ガレヲンの加護"
+              },
+              "is_position_locked": true
+            }
+          },
+          "quick_user_summon_id": 1315045463,
+          "is_open_sub_summon": true
+        },
+        "unlock_count": 1
+      }
+    ],
+    "total_turn": 66,
+    "tutorial_info": {
+      "start_tutorial_id": null,
+      "select_id": null,
+      "message_list": [],
+      "mission": null,
+      "step": null
+    }
+  }
+}

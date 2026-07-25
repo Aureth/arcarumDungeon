@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贤者肉鸽助手</title>
+    <link rel="stylesheet" href="../map/map.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-row">
+            <h1 id="map-title">贤者肉鸽助手</h1>
+            <span id="map-turn" class="turn-badge" hidden></span>
+          </div>
+          <p id="map-sub" class="sub">等待地城数据…</p>
+        </div>
+        <div class="controls extension-controls">
+          <button type="button" id="btn-recheck" class="btn">重新检查页面</button>
+          <button type="button" id="btn-stop" class="btn ghost">停止监听</button>
+        </div>
+        <div class="controls preview-controls" hidden>
+          <button type="button" id="btn-preview-day1" class="btn ghost">Day1</button>
+          <button type="button" id="btn-preview-day2" class="btn">Day2</button>
+        </div>
+      </header>
+
+      <nav class="tabs" role="tablist" aria-label="主面板">
+        <button
+          type="button"
+          class="tab is-active"
+          role="tab"
+          id="tab-map"
+          aria-selected="true"
+          aria-controls="panel-map"
+          data-tab="map"
+        >
+          地图
+        </button>
+        <button
+          type="button"
+          class="tab"
+          role="tab"
+          id="tab-spellbook"
+          aria-selected="false"
+          aria-controls="panel-spellbook"
+          data-tab="spellbook"
+        >
+          导本
+        </button>
+        <button
+          type="button"
+          class="tab"
+          role="tab"
+          id="tab-party"
+          aria-selected="false"
+          aria-controls="panel-party"
+          data-tab="party"
+        >
+          编队
+        </button>
+      </nav>
+
+      <div
+        class="tab-panel is-active"
+        role="tabpanel"
+        id="panel-map"
+        aria-labelledby="tab-map"
+        data-tab-panel="map"
+      >
+        <main class="layout">
+          <section class="map-column">
+            <div class="map-panel">
+              <div id="map" class="map-host"></div>
+              <div class="node-panel" aria-label="节点筛选">
+                <div id="node-list" class="node-list"></div>
+              </div>
+            </div>
+          </section>
+          <aside class="side">
+            <div class="panel progress-card">
+              <h2>攻略进度</h2>
+              <ul class="progress-rows">
+                <li class="progress-row is-turn">
+                  <span class="progress-label">日程</span>
+                  <p id="progress-text" class="progress-value">第 — 天 · 第 — 回合</p>
+                </li>
+                <li class="progress-row is-point" title="地城货币">
+                  <span class="progress-label">货币</span>
+                  <span id="progress-point-value" class="progress-value">—</span>
+                </li>
+                <li class="progress-row is-miasma" title="瘴气">
+                  <span class="progress-label">瘴气</span>
+                  <span id="progress-miasma-text" class="progress-value">—</span>
+                </li>
+              </ul>
+            </div>
+            <div class="panel node-detail-panel">
+              <h2>节点详情</h2>
+              <div id="node-detail" class="node-detail">
+                <p class="node-detail-empty">点击地图节点查看详情</p>
+              </div>
+              <details id="node-debug" class="node-debug" hidden>
+                <summary>Debug 字段</summary>
+                <pre id="detail-debug" class="detail">—</pre>
+              </details>
+            </div>
+            <div class="panel route-card">
+              <h2>路径规划</h2>
+              <div class="route-presets" role="group" aria-label="路线权重">
+                <button type="button" class="btn ghost route-preset is-active" data-preset="short">
+                  最短
+                </button>
+                <button type="button" class="btn ghost route-preset" data-preset="reward">
+                  收益
+                </button>
+                <button type="button" class="btn ghost route-preset" data-preset="safe">
+                  安全
+                </button>
+              </div>
+              <div class="route-actions">
+                <button type="button" id="btn-route-manual" class="btn ghost">微调</button>
+                <button type="button" id="btn-route-undo" class="btn ghost" disabled>撤销</button>
+                <button type="button" id="btn-route-clear" class="btn ghost" disabled>放弃</button>
+              </div>
+              <p id="route-hint" class="route-hint">
+                左键查看节点；右键设为目标 / 加途经。开启微调后左键点相邻格改道。
+              </p>
+              <dl id="route-stats" class="route-stats" hidden></dl>
+            </div>
+            <div class="panel">
+              <h2>使用说明</h2>
+              <pre id="guide" class="detail">加载中…</pre>
+            </div>
+            <div class="panel">
+              <h2>状态</h2>
+              <pre id="status" class="detail">idle</pre>
+            </div>
+          </aside>
+        </main>
+      </div>
+
+      <div
+        class="tab-panel"
+        role="tabpanel"
+        id="panel-spellbook"
+        aria-labelledby="tab-spellbook"
+        data-tab-panel="spellbook"
+        hidden
+      >
+        <div class="page">
+          <div class="panel">
+            <h2>本局持有</h2>
+            <p class="page-note">
+              局内通常只能增量监听到获得/删除/转换；开局已有或漏掉的条目可能不完整。
+              若需确认当前持有的全部导本，请在游戏内打开导本列表以刷新加载（该同步逻辑稍后接入）。
+            </p>
+            <div id="spellbook-owned" class="page-body muted">等待导本数据…</div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h2>导本目录</h2>
+              <div class="panel-actions">
+                <button type="button" id="btn-export-spellbook-json" class="btn ghost">
+                  导出 JSON
+                </button>
+                <button type="button" id="btn-export-spellbook-csv" class="btn ghost">
+                  导出 CSV
+                </button>
+              </div>
+            </div>
+            <p class="page-note">
+              监听到的导本按 <code>status_id</code> 累积（跨局保留）。稀有度：铜1 / 银2 / 金3。
+            </p>
+            <div id="spellbook-catalog" class="page-body muted">尚无记录</div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="tab-panel"
+        role="tabpanel"
+        id="panel-party"
+        aria-labelledby="tab-party"
+        data-tab-panel="party"
+        hidden
+      >
+        <div class="page">
+          <div class="panel">
+            <h2>编队</h2>
+            <p class="page-note">
+              数据来自 <code>party_status</code>（触发场景多，被动监听即可）。当前仅展示 HP；角色立绘稍后接入。
+            </p>
+            <div id="party-body" class="page-body muted">等待 party_status…</div>
+          </div>
+          <div class="panel">
+            <h2>说明</h2>
+            <p class="page-note">
+              每行：当前 HP / 最大 HP。主人公标「主」，其余按队伍序号。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="disclaimer" title="详见仓库 README「使用免责声明」">
+        非官方工具 · 仅供参考 · 风险自负 · 请遵守游戏用户协议
+      </footer>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

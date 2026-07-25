@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "t": "2026-07-25T03:32:54.005Z",
+    "method": "GET",
+    "path": "/rest/arcarum3/dungeon/spacebook_status_list",
+    "request": null,
+    "response_keys": [
+      "status_list"
+    ]
+  },
+  "response": {
+    "status_list": [
+      {
+        "status_id": 31,
+        "icon_category": 1,
+        "icon_type": 401,
+        "rarity": 2,
+        "is_duplication_possible": 0,
+        "deck_condition": 0,
+        "target_type": null,
+        "target_param": "",
+        "display_ailment_id": null,
+        "user_status_id": 10228116,
+        "name": "敵の属性に関わらず弱点をつく(重複不可)"
+      },
+      {
+        "status_id": 2,
+        "icon_category": 1,
+        "icon_type": 2,
+        "rarity": 1,
+        "is_duplication_possible": 1,
+        "deck_condition": 0,
+        "target_type": null,
+        "target_param": "",
+        "display_ailment_id": null,
+        "user_status_id": 10228117,
+        "name": "連続攻撃確率UP(20%)"
+      }
+    ]
+  }
+}

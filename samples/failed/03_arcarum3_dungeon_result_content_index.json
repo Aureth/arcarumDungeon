@@ -1,0 +1,992 @@
+﻿{
+    "t":  "2026-07-24T10:00:20.619Z",
+    "method":  "GET",
+    "path":  "/arcarum3/dungeon/result/content/index",
+    "status":  200,
+    "mimeType":  "application/json",
+    "request":  null,
+    "response":  {
+                     "data":  "%3Cdiv%20class%3D%22require-css%22%20data-css%3D%22%2Farcarum3%2Fdungeon_result.css%22%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22root%22%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22pop%22%3E%3C%2Fdiv%3E%3Cscript%20type%3D%22text%2Ftemplate%22%20id%3D%22tpl-item-detail%22%3E%0A%3Cdiv%20class%3D%22prt-item-detail%22%3E%0A%09%3C%25%20if%28type%20%3D%3D%20%22weapon%22%20%7C%7C%20type%20%3D%3D%20%22summon%22%29%7B%20%25%3E%0A%09%09%3Cdiv%20class%3D%22prt-reward-image%22%3E%0A%09%09%09%3Cdiv%3E%3Cimg%20class%3D%22img-reward%22%20src%3D%22https%3A%2F%2Fprd-game-a-granbluefantasy.akamaized.net%2Fassets%2Fimg_low%2Fsp%2Fassets%2F%3C%25%3D%20type%20%25%3E%2Fm%2F%3C%25%20if%28detail.quality%20%3E%200%29%7B%20%25%3E%3C%25%3D%20detail.regular_id%20%25%3E%3C%25%20%7Delse%7B%20%25%3E%3C%25%3D%20id%20%25%3E%3C%25%20%7D%20%25%3E.jpg%22%20alt%3D%22%3C%25%20if%28detail.quality%20%3E%200%29%7B%20%25%3E%3C%25%3D%20detail.regular_id%20%25%3E%3C%25%20%7Delse%7B%20%25%3E%3C%25%3D%20id%20%25%3E%3C%25%20%7D%20%25%3E%22%20%2F%3E%3C%2Fdiv%3E%0A%09%09%09%3C%25%20if%28detail.quality%20%3E%200%29%7B%20%25%3E%3Cdiv%20class%3D%22prt-detail-quality%22%3E%2B%3C%25%3D%20detail.quality%20%25%3E%3C%2Fdiv%3E%3C%25%20%7D%20%25%3E%0A%09%09%09%0A%09%09%09%3C%25%20if%28%21_.isEmpty%28detail.augment_image%29%29%20%7B%20%25%3E%0A%09%09%09%09%3Cimg%20class%3D%22ico-ex-skill%22%20src%3D%22https%3A%2F%2Fprd-game-a-granbluefantasy.akamaized.net%2Fassets%2Fimg_low%2Fsp%2Fui%2Ficon%2Faugment_skill%2F%3C%25%3D%20detail.augment_image%5B0%5D%20%25%3E.png%22%20alt%3D%22%3C%25%3D%20detail.augment_image%5B0%5D%20%25%3E%22%20%2F%3E%0A%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%0A%09%09%09%3C%25%20if%20%28%21_.isEmpty%28detail.arousal%29%20%26%26%20detail.arousal.is_complete_condition%29%20%7B%20%25%3E%0A%09%09%09%09%3Cimg%20class%3D%22ico-arousal-type%22%20src%3D%22https%3A%2F%2Fprd-game-a-granbluefantasy.akamaized.net%2Fassets%2Fimg_low%2Fsp%2Fui%2Ficon%2Farousal_type%2Ftype_%3C%25%3D%20detail.arousal.form%20%25%3E.png%22%3E%0A%09%09%09%3C%25%20%7D%20else%20if%20%28typeof%20arousalImageType%20%21%3D%3D%20%27undefined%27%20%26%26%20arousalImageType%29%20%7B%20%25%3E%0A%09%09%09%09%0A%09%09%09%09%3Cimg%20class%3D%22ico-arousal-type%22%20src%3D%22https%3A%2F%2Fprd-game-a-granbluefantasy.akamaized.net%2Fassets%2Fimg_low%2Fsp%2Fui%2Ficon%2Farousal_type%2Ftype_%3C%25%3D%20arousalImageType%20%25%3E.png%22%3E%0A%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%3C%2Fdiv%3E%0A%09%3C%25%20%7Delse%7B%20%25%3E%0A%09%09%3Cdiv%20class%3D%22prt-reward-image%22%3E%0A%09%09%09%3Cdiv%3E%0A%09%09%09%3C%25%20const%20_itemImagePath%20%3D%20detail.itemImagePath%20%7C%7C%20%60https%3A%2F%2Fprd-game-a-granbluefantasy.akamaized.net%2Fassets%2Fimg_low%2Fsp%2Fassets%2F%24%7Btype%7D%2Fm%2F%24%7Bid%7D.jpg%60%20%25%3E%0A%09%09%09%3Cimg%20src%3D%22%3C%25%3D%20_itemImagePath%20%25%3E%22%20class%3D%22img-reward%22%3E%0A%09%09%09%3C%2Fdiv%3E%0A%09%09%3C%2Fdiv%3E%0A%09%3C%25%20%7D%20%25%3E%0A%09%3Cdiv%20class%3D%22prt-reward-info%22%3E%0A%09%09%3C%25%20if%28type%20%3D%3D%20%22weapon%22%20%7C%7C%20type%20%3D%3D%20%22summon%22%29%7B%20%25%3E%0A%09%09%09%3C%25%20const%20isOdiant%20%3D%20type%20%3D%3D%3D%20%27weapon%27%20%26%26%20%21%21detail.odiant%3F.is_odiant%20%25%3E%0A%09%09%09%3Cdiv%20class%3D%22txt-reward-name%22%3E%0A%09%09%09%09%3C%25%3D%20detail.name%20%25%3E%0A%09%09%09%09%3C%25%20if%28type%20%3D%3D%20%22weapon%22%29%7B%20%25%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22ico-weapon-%3C%25%3D%20detail.kind%20%25%3E%22%3E%3C%2Fdiv%3E%0A%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%3C%2Fdiv%3E%0A%09%09%09%3C%25%20if%28type%20%3D%3D%20%22weapon%22%20%26%26%20_.isEmpty%28detail.articleComment%29%20%3D%3D%20false%29%7B%20%25%3E%0A%09%09%09%09%0A%09%09%09%09%3Cdiv%20class%3D%22txt-flavor-comment%22%3E%0A%09%09%09%09%09%3C%25%3D%20detail.articleComment%20%25%3E%0A%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%3Cdiv%20class%3D%22prt-reward-status%22%3E%0A%09%09%09%09%3Cdiv%20class%3D%22prt-hp%22%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-hp-title%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-hp%22%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-min-hp%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-status-small%22%20data-title%3D%22MIN%22%3EMIN%3C%2Fdiv%3E%3Cdiv%20class%3D%22txt-hp-value%22%20data-title%3D%22%3C%25%3D%20detail.default_hp%20%25%3E%22%3E%3C%25%3D%20detail.default_hp%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22txt-hyphen%22%20data-title%3D%22-%22%3E-%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-max-hp%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-status-small%22%20data-title%3D%22MAX%22%3EMAX%3C%2Fdiv%3E%3Cdiv%20class%3D%22txt-hp-value%22%20data-title%3D%22%3C%25%3D%20detail.max_hp%20%25%3E%22%3E%3C%25%3D%20detail.max_hp%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%2Fdiv%3E%0A%0A%09%09%09%09%3Cdiv%20class%3D%22prt-attack%22%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-atk-title%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-atk%22%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-min-atk%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-status-small%22%20data-title%3D%22MIN%22%3EMIN%3C%2Fdiv%3E%3Cdiv%20class%3D%22txt-atk-value%22%20data-title%3D%22%3C%25%3D%20detail.default_atk%20%25%3E%22%3E%3C%25%3D%20detail.default_atk%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22txt-hyphen%22%20data-title%3D%22-%22%3E-%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-max-atk%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-status-small%22%20data-title%3D%22MAX%22%3EMAX%3C%2Fdiv%3E%3Cdiv%20class%3D%22txt-atk-value%22%20data-title%3D%22%3C%25%3D%20detail.max_atk%20%25%3E%22%3E%3C%25%3D%20detail.max_atk%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%3C%2Fdiv%3E%0A%0A%09%09%09%0A%09%09%09%3C%25%20if%28type%20%3D%3D%20%22weapon%22%29%7B%20%25%3E%0A%09%09%09%09%3C%25%20if%28%21%21detail.special_name%20%26%26%20%21%21detail.special_comment%29%7B%20%25%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-reward-params%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-special%22%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-name%22%3E%E5%A5%A5%E7%BE%A9%EF%BC%9A%3C%25%3D%20detail.special_name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%3C%25%3D%20detail.special_comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%09%0A%09%09%09%09%3C%25%20if%20%28detail.special_2_name%29%20%7B%20%25%3E%0A%09%09%09%09%3Cdiv%20class%3D%22prt-reward-params%20feature-special%22%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-special%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-name%22%3E%3Cspan%20class%3D%22txt-yellow%22%3E%E7%89%B9%E6%AE%8A%E6%AD%A6%E5%99%A8%E5%BC%B7%E5%8C%96%3C%2Fspan%3E%E3%81%A7%E5%A5%A5%E7%BE%A9%E5%8A%B9%E6%9E%9C%E3%81%8C%E5%A4%89%E5%8C%96%E3%81%97%E3%81%BE%E3%81%99%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%3C%25%3D%20detail.special_2_comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%09%3C%25%20_.each%28detail.skillList%2C%20function%28skill%29%7B%20%25%3E%0A%09%09%09%09%09%3C%25%20if%20%28skill.name%29%20%7B%20%25%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22prt-reward-params%22%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-skill%22%3E%0A%09%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-name%22%3E%E3%82%B9%E3%82%AD%E3%83%AB%EF%BC%9A%3C%25%3D%20skill.name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%09%3C%25%20if%20%281%20%3C%20%2Bskill.masterable_level%29%20%7B%20%25%3E%0A%09%09%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-master-level%22%3E%E7%BF%92%E5%BE%97%20Lv%3C%25%3D%20skill.masterable_level%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%3C%25%3D%20skill.comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%09%3C%25%20%7D%29%3B%20%25%3E%0A%09%09%09%09%3C%25%20const%20exSkillCategory%20%3D%20isOdiant%20%3F%20%27%E9%AD%94%E8%9D%95%EF%BC%9A%27%20%3A%20%27EX%E3%82%B9%E3%82%AD%E3%83%AB%EF%BC%9A%27%3B%20%25%3E%0A%09%09%09%09%3C%25%20const%20additionalClass%20%3D%20isOdiant%20%3F%20%27odiant%27%20%3A%20%27ex-skill%27%3B%20%25%3E%0A%09%09%09%09%3C%25%20if%28detail.augment_skill%29%7B%20%25%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22%3C%25%3D%20clsx%28%27prt-reward-params%27%2C%20additionalClass%29%20%25%3E%22%3E%0A%09%09%09%09%09%09%3C%25%20_.each%28detail.augment_skill%2C%20%28_argmentSkillWrapper%29%20%3D%3E%20%7B%20%25%3E%0A%09%09%09%09%09%09%09%3C%25%20_.each%28_argmentSkillWrapper%2C%20%28_argmentSkill%29%20%3D%3E%20%7B%20%25%3E%0A%09%09%09%09%09%09%09%09%3Cdiv%3E%3C%25%3D%20%60%24%7BexSkillCategory%7D%24%7B_argmentSkill.name%7D%24%7B_argmentSkill.permeation%7D%20%24%7B_argmentSkill.effect_value%7D%60%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3C%25%20%7D%29%3B%20%25%3E%0A%09%09%09%09%09%09%3C%25%20%7D%29%3B%20%25%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%0A%09%09%09%3C%25%20%7Delse%20if%28type%20%3D%3D%20%22summon%22%29%7B%20%25%3E%0A%09%09%09%09%0A%09%09%09%09%3C%25%20if%28detail.maxSkill%29%7B%20%25%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-reward-params%20feature-special%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-special%22%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-name%22%3E5%E6%AE%B5%E9%9A%8E%E4%B8%8A%E9%99%90%E8%A7%A3%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E7%8A%B6%E6%85%8B%E3%81%AE%E5%8A%B9%E6%9E%9C%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-special%22%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%E5%8F%AC%E5%96%9A%EF%BC%9A%3C%25%3D%20detail.maxSpecialSkill.name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%3C%25%3D%20detail.maxSpecialSkill.comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3Chr%20class%3D%22onm-horizontal-line%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-special%22%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%E5%8A%A0%E8%AD%B7%EF%BC%9A%3C%25%3D%20detail.maxSkill.name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%0A%09%09%09%09%09%09%09%09%3Cdiv%3E%3C%25%3D%20detail.maxSkill.comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%09%3Cdiv%3E%0A%09%09%09%09%09%09%09%09%09%5B%E3%82%B5%E3%83%96%E5%8A%B9%E6%9E%9C%5D%3C%25%3D%20detail.maxSubSkill.comment%20%25%3E%0A%09%09%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%25%20%7Delse%7B%20%25%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-reward-params%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-special%22%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-name%22%3E%E5%8F%AC%E5%96%9A%EF%BC%9A%3C%25%3D%20detail.special_name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%3C%25%3D%20detail.special_comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-reward-params%22%3E%0A%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-skill%22%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-name%22%3E%E5%8A%A0%E8%AD%B7%EF%BC%9A%3C%25%3D%20detail.skillList%5B0%5D.name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%0A%09%09%09%09%09%09%09%09%3Cul%3E%0A%09%09%09%09%09%09%09%09%09%3Cli%3E%3C%25%3D%20detail.skillList%5B0%5D.comment%20%25%3E%3C%2Fli%3E%0A%09%09%09%09%09%09%09%09%09%0A%09%09%09%09%09%09%09%09%09%3C%25%20if%20%28%21_.isEmpty%28detail.sub_skill%20%26%26%20detail.sub_skill%5B0%5D%29%20%7C%7C%20detail.unreleased_sub_skill%29%20%7B%20%25%3E%0A%09%09%09%09%09%09%09%09%09%09%3Cli%3E%0A%09%09%09%09%09%09%09%09%09%09%09%3C%25%20if%20%28detail.unreleased_sub_skill%29%20%7B%20%25%3E%0A%09%09%09%09%09%09%09%09%09%09%09%09%3Cdiv%20class%3D%22txt-master-level%22%3E%E3%82%B5%E3%83%96%E5%8A%A0%E8%AD%B7%E7%BF%92%E5%BE%97%20Lv%20%3C%25%3D%20detail.unreleased_sub_skill.open_condition.release_level%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%09%09%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%09%09%09%09%09%09%09%09%5B%E3%82%B5%E3%83%96%E8%A3%85%E5%82%99%E6%99%82%5D%3C%25%3D%20detail.unreleased_sub_skill%20%3F%20detail.unreleased_sub_skill.comment%20%3A%20detail.sub_skill%5B0%5D.comment%20%25%3E%0A%09%09%09%09%09%09%09%09%09%09%3C%2Fli%3E%0A%09%09%09%09%09%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%09%09%09%09%09%3C%2Ful%3E%0A%09%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%09%3C%25%20%7D%20%25%3E%0A%0A%09%09%09%09%3C%25%20if%20%28detail.is_uncap%29%20%7B%20%25%3E%0A%09%09%09%09%09%0A%09%09%09%09%09%3Cdiv%20class%3D%22txt-summon-uncap%22%3E3%E5%9B%9E%E4%B8%8A%E9%99%90%E8%A7%A3%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E7%8A%B6%E6%85%8B%E3%81%A7%3Cbr%3E%E7%8D%B2%E5%BE%97%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%EF%BC%81%3C%2Fdiv%3E%0A%09%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%3C%25%20if%20%28typeof%20enableAutoConvert%20%21%3D%3D%20%27undefined%27%20%26%26%20enableAutoConvert%29%7B%20%25%3E%0A%09%09%09%09%0A%09%09%09%09%3Cdiv%20class%3D%22cnt-auto-convert%20adjust-left%22%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22prt-auto-convert%22%3E%3C%2Fdiv%3E%0A%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%3C%25%20%7D%20else%20%7B%20%25%3E%0A%09%09%09%3Cdiv%20class%3D%22txt-reward-name%22%3E%3C%25%3D%20detail.name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%3C%25%20if%28detail.comment%29%7B%20%25%3E%0A%09%09%09%09%3Cdiv%20class%3D%22prt-popup-frame%22%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22txt-reward-comment%22%3E%3C%25%3D%20detail.comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%09%3C%25%20if%28detail.evo_comment%29%7B%20%25%3E%0A%09%09%09%09%3Cdiv%20class%3D%22txt-reward-comment%22%3E%3C%25%3D%20detail.evo_comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%3C%25%20%7D%20%25%3E%0A%09%09%3C%25%20%7D%20%25%3E%0A%09%09%3C%25%20if%28type%20%21%3D%3D%20%27weapon%27%20%26%26%20type%20%21%3D%3D%20%27summon%27%20%26%26%20detail.skill%29%7B%20%25%3E%0A%09%09%09%3Cdiv%20class%3D%22prt-reward-params%20skillplus%22%3E%0A%09%09%09%09%3Cdiv%20class%3D%22txt-orange%22%3E%E4%BB%A5%E4%B8%8B%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%8C%E8%BF%BD%E5%8A%A0%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%3C%2Fdiv%3E%0A%09%09%09%09%3Cdiv%20class%3D%22txt-reward-skill%22%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22txt-name%22%3E%E3%82%B9%E3%82%AD%E3%83%AB%EF%BC%9A%3C%25%3D%20detail.skill.name%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%09%3Cdiv%20class%3D%22txt-description%22%3E%3C%25%3D%20detail.skill.comment%20%25%3E%3C%2Fdiv%3E%0A%09%09%09%09%3C%2Fdiv%3E%0A%09%09%09%3C%2Fdiv%3E%0A%09%09%3C%25%20%7D%20%25%3E%0A%0A%09%3C%2Fdiv%3E%0A%3C%2Fdiv%3E%0A%3C%2Fscript%3E%3Cscript%20type%3D%22text%2Ftemplate%22%20id%3D%22tpl-other-detail%22%3E%3Cdiv%20class%3D%22prt-other-item-detail%22%3E%3Cdiv%20class%3D%22prt-reward-image%22%3E%3Cimg%20src%3D%22%3C%25%3D%20itemImg%20%25%3E%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22prt-reward-info%22%3E%3Cdiv%20class%3D%22txt-other-item-name%22%3E%3C%25%3D%20name%20%25%3E%3C%2Fdiv%3E%3C%25%20if%20%28typeof%20comment%20%21%3D%3D%20%27undefined%27%20%26%26%20comment%29%20%7B%20%25%3E%3Cdiv%20class%3D%22prt-reward-detail%22%3E%3C%25%3D%20comment%20%25%3E%3C%2Fdiv%3E%3C%25%20%7D%20%25%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fscript%3E%0A%0A",
+                     "option":  {
+                                    "langMsg":  {
+                                                    "general_chat_type_message":  {
+                                                                                      "msgid":  "general_chat_type_message",
+                                                                                      "msg":  "テキスト入力"
+                                                                                  },
+                                                    "guild_main_103":  {
+                                                                           "msgid":  "guild_main_103",
+                                                                           "msg":  "送信完了"
+                                                                       },
+                                                    "guild_main_106":  {
+                                                                           "msgid":  "guild_main_106",
+                                                                           "msg":  "チャットを送りました。"
+                                                                       },
+                                                    "guild_main_107":  {
+                                                                           "msgid":  "guild_main_107",
+                                                                           "msg":  "禁止ワードが含まれています。"
+                                                                       },
+                                                    "guild_main_108":  {
+                                                                           "msgid":  "guild_main_108",
+                                                                           "msg":  "チャット"
+                                                                       },
+                                                    "guild_main_114":  {
+                                                                           "msgid":  "guild_main_114",
+                                                                           "msg":  "スタンプを送りました。"
+                                                                       },
+                                                    "guild_main_145":  {
+                                                                           "msgid":  "guild_main_145",
+                                                                           "msg":  "利用制限"
+                                                                       },
+                                                    "guild_main_146":  {
+                                                                           "msgid":  "guild_main_146",
+                                                                           "msg":  "先の利用から5秒経過すると\u003cbr\u003e再度利用可能です。"
+                                                                       },
+                                                    "guild_main_147":  {
+                                                                           "msgid":  "guild_main_147",
+                                                                           "msg":  "チャット(スタンプ)"
+                                                                       },
+                                                    "guild_main_148":  {
+                                                                           "msgid":  "guild_main_148",
+                                                                           "msg":  "エラーにより送信できませんでした。"
+                                                                       },
+                                                    "guild_main_149":  {
+                                                                           "msgid":  "guild_main_149",
+                                                                           "msg":  "1文字以上入力してください。"
+                                                                       },
+                                                    "guild_main_150":  {
+                                                                           "msgid":  "guild_main_150",
+                                                                           "msg":  "%s文字以内で入力してください。"
+                                                                       },
+                                                    "logout_error_01":  {
+                                                                            "msgid":  "logout_error_01",
+                                                                            "msg":  "エラー"
+                                                                        },
+                                                    "logout_error_02":  {
+                                                                            "msgid":  "logout_error_02",
+                                                                            "msg":  "かんたん会員の方はログアウトできません。"
+                                                                        },
+                                                    "menu_pop_1":  {
+                                                                       "msgid":  "menu_pop_1",
+                                                                       "msg":  "共闘"
+                                                                   },
+                                                    "menu_pop_2":  {
+                                                                       "msgid":  "menu_pop_2",
+                                                                       "msg":  "移動先選択"
+                                                                   },
+                                                    "menu_pop_3":  {
+                                                                       "msgid":  "menu_pop_3",
+                                                                       "msg":  "停止中"
+                                                                   },
+                                                    "tutorial_movie_1":  {
+                                                                             "msgid":  "tutorial_movie_1",
+                                                                             "msg":  "はじブルで攻略指南！！"
+                                                                         },
+                                                    "pop_treasure_title":  {
+                                                                               "msgid":  "pop_treasure_title",
+                                                                               "msg":  "トレジャー"
+                                                                           },
+                                                    "pop_treasure_title_2":  {
+                                                                                 "msgid":  "pop_treasure_title_2",
+                                                                                 "msg":  "お気に入り登録"
+                                                                             },
+                                                    "sequencequest_progress_1":  {
+                                                                                     "msgid":  "sequencequest_progress_1",
+                                                                                     "msg":  "クエスト再開"
+                                                                                 },
+                                                    "item_detail_1":  {
+                                                                          "msgid":  "item_detail_1",
+                                                                          "msg":  "アイテム詳細"
+                                                                      },
+                                                    "common_plus_value":  {
+                                                                              "msgid":  "common_plus_value",
+                                                                              "msg":  "+%s"
+                                                                          },
+                                                    "permeation_1":  {
+                                                                         "msgid":  "permeation_1",
+                                                                         "msg":  " 深度%s"
+                                                                     },
+                                                    "prm_1":  {
+                                                                  "msgid":  "prm_1",
+                                                                  "msg":  " 深度%s"
+                                                              },
+                                                    "prm_2":  {
+                                                                  "msgid":  "prm_2",
+                                                                  "msg":  "深度%s1 / %s2"
+                                                              },
+                                                    "pop_get_title_1":  {
+                                                                            "msgid":  "pop_get_title_1",
+                                                                            "msg":  "称号獲得"
+                                                                        },
+                                                    "pop_get_title_2":  {
+                                                                            "msgid":  "pop_get_title_2",
+                                                                            "msg":  "他称号を%s個獲得しました"
+                                                                        },
+                                                    "pop_get_title_3":  {
+                                                                            "msgid":  "pop_get_title_3",
+                                                                            "msg":  "称号設定"
+                                                                        },
+                                                    "pop_select_set_title":  {
+                                                                                 "msgid":  "pop_select_set_title",
+                                                                                 "msg":  "編成セット切り替え"
+                                                                             },
+                                                    "pop_select_set_alert_1":  {
+                                                                                   "msgid":  "pop_select_set_alert_1",
+                                                                                   "msg":  "このクエストでは\u003cbr\u003e編成セットEx A、Ex Bのみ使用できます。"
+                                                                               },
+                                                    "pop_select_set_alert_2":  {
+                                                                                   "msgid":  "pop_select_set_alert_2",
+                                                                                   "msg":  "＜解放条件＞\u003cbr\u003eアーカルムの転世 EXTREMEを\u003cbr\u003e全てクリアすることで解放できます。"
+                                                                               },
+                                                    "pop_select_set_alert_3":  {
+                                                                                   "msgid":  "pop_select_set_alert_3",
+                                                                                   "msg":  "編成サンプルからの登録は\u003cbr\u003e編成セットA/Bのみ登録可能です。"
+                                                                               },
+                                                    "pop_select_set_alert_4":  {
+                                                                                   "msgid":  "pop_select_set_alert_4",
+                                                                                   "msg":  "このクエストでは、\u003cbr\u003e編成セットA、Bのみ使用できます。"
+                                                                               },
+                                                    "pop_select_set_alert_5":  {
+                                                                                   "msgid":  "pop_select_set_alert_5",
+                                                                                   "msg":  "%sからの登録は\u003cbr\u003e編成セットA/Bのみ登録可能です。"
+                                                                               },
+                                                    "pop_select_set_setA":  {
+                                                                                "msgid":  "pop_select_set_setA",
+                                                                                "msg":  "Set A"
+                                                                            },
+                                                    "pop_select_set_setB":  {
+                                                                                "msgid":  "pop_select_set_setB",
+                                                                                "msg":  "Set B"
+                                                                            },
+                                                    "pop_select_set_extraA":  {
+                                                                                  "msgid":  "pop_select_set_extraA",
+                                                                                  "msg":  "Ex A"
+                                                                              },
+                                                    "pop_select_set_extraB":  {
+                                                                                  "msgid":  "pop_select_set_extraB",
+                                                                                  "msg":  "Ex B"
+                                                                              },
+                                                    "pop_mission_update_title":  {
+                                                                                     "msgid":  "pop_mission_update_title",
+                                                                                     "msg":  "ミッション"
+                                                                                 },
+                                                    "pop_mission_update_guild_title":  {
+                                                                                           "msgid":  "pop_mission_update_guild_title",
+                                                                                           "msg":  "ミッション"
+                                                                                       },
+                                                    "pop_mission_update_user_title":  {
+                                                                                          "msgid":  "pop_mission_update_user_title",
+                                                                                          "msg":  "ミッション"
+                                                                                      },
+                                                    "pop_mission_update_eventmission_title":  {
+                                                                                                  "msgid":  "pop_mission_update_eventmission_title",
+                                                                                                  "msg":  "イベントミッション"
+                                                                                              },
+                                                    "pop_mission_update_eventpoint_title":  {
+                                                                                                "msgid":  "pop_mission_update_eventpoint_title",
+                                                                                                "msg":  "フォスロジア"
+                                                                                            },
+                                                    "pop_mission_update_beginnermission_title":  {
+                                                                                                     "msgid":  "pop_mission_update_beginnermission_title",
+                                                                                                     "msg":  "新米騎空士応援ミッション"
+                                                                                                 },
+                                                    "pop_skyscope_achieved_mission_title":  {
+                                                                                                "msgid":  "pop_skyscope_achieved_mission_title",
+                                                                                                "msg":  "スカイスコープ"
+                                                                                            },
+                                                    "pop_skyscope_achieved_mission_over_mission_message":  {
+                                                                                                               "msgid":  "pop_skyscope_achieved_mission_over_mission_message",
+                                                                                                               "msg":  "他、%s件のミッションを達成"
+                                                                                                           },
+                                                    "pop_skyscope_achieved_mission_got_reward":  {
+                                                                                                     "msgid":  "pop_skyscope_achieved_mission_got_reward",
+                                                                                                     "msg":  "他、報酬を%s個獲得！"
+                                                                                                 },
+                                                    "pop_to_skyscope_button":  {
+                                                                                   "msgid":  "pop_to_skyscope_button",
+                                                                                   "msg":  "スカイスコープへ"
+                                                                               },
+                                                    "pop_biography_achieved_mission_ok":  {
+                                                                                              "msgid":  "pop_biography_achieved_mission_ok",
+                                                                                              "msg":  "死神代行業へ"
+                                                                                          },
+                                                    "pop_coaching_achieved_mission_title":  {
+                                                                                                "msgid":  "pop_coaching_achieved_mission_title",
+                                                                                                "msg":  "シェロカルテの特別訓練"
+                                                                                            },
+                                                    "pop_coaching_achieved_mission_ok":  {
+                                                                                             "msgid":  "pop_coaching_achieved_mission_ok",
+                                                                                             "msg":  "特別訓練へ"
+                                                                                         },
+                                                    "pop_coaching_grade_up_title":  {
+                                                                                        "msgid":  "pop_coaching_grade_up_title",
+                                                                                        "msg":  "段位達成"
+                                                                                    },
+                                                    "pop_coaching_grade_up_title_echelon":  {
+                                                                                                "msgid":  "pop_coaching_grade_up_title_echelon",
+                                                                                                "msg":  "伝位達成"
+                                                                                            },
+                                                    "txt_coaching_grade":  {
+                                                                               "msgid":  "txt_coaching_grade",
+                                                                               "msg":  "段位"
+                                                                           },
+                                                    "txt_coaching_grade_echelon":  {
+                                                                                       "msgid":  "txt_coaching_grade_echelon",
+                                                                                       "msg":  "伝位"
+                                                                                   },
+                                                    "pop_common_rank_up_title":  {
+                                                                                     "msgid":  "pop_common_rank_up_title",
+                                                                                     "msg":  "Rankアップ"
+                                                                                 },
+                                                    "pop_select_reward_title":  {
+                                                                                    "msgid":  "pop_select_reward_title",
+                                                                                    "msg":  "十賢者加入応援キャンペーン"
+                                                                                },
+                                                    "pop_select_reward_button":  {
+                                                                                     "msgid":  "pop_select_reward_button",
+                                                                                     "msg":  "キャンペーンページへ"
+                                                                                 },
+                                                    "pop_common_zenith_bonus_open_title":  {
+                                                                                               "msgid":  "pop_common_zenith_bonus_open_title",
+                                                                                               "msg":  "Limit Bonus 解放"
+                                                                                           },
+                                                    "pop_common_zc_up_title":  {
+                                                                                   "msgid":  "pop_common_zc_up_title",
+                                                                                   "msg":  "Limit Bonus Classアップ"
+                                                                               },
+                                                    "pop_common_jobmaster_title":  {
+                                                                                       "msgid":  "pop_common_jobmaster_title",
+                                                                                       "msg":  "コンプリートボーナス習得"
+                                                                                   },
+                                                    "pop_common_jobability_title":  {
+                                                                                        "msgid":  "pop_common_jobability_title",
+                                                                                        "msg":  "アビリティ習得"
+                                                                                    },
+                                                    "pop_common_comeback_title":  {
+                                                                                      "msgid":  "pop_common_comeback_title",
+                                                                                      "msg":  "カムバックミッション"
+                                                                                  },
+                                                    "pop_common_comeback_ok":  {
+                                                                                   "msgid":  "pop_common_comeback_ok",
+                                                                                   "msg":  "ミッションページへ"
+                                                                               },
+                                                    "pop_common_profile_room_title":  {
+                                                                                          "msgid":  "pop_common_profile_room_title",
+                                                                                          "msg":  "アイテム解放"
+                                                                                      },
+                                                    "completion_bonus_text":  {
+                                                                                  "msgid":  "completion_bonus_text",
+                                                                                  "msg":  "%sのコンプリートボーナス"
+                                                                              },
+                                                    "campaign_mission_1":  {
+                                                                               "msgid":  "campaign_mission_1",
+                                                                               "msg":  "サマーキャンペーン"
+                                                                           },
+                                                    "campaign_mission_2":  {
+                                                                               "msgid":  "campaign_mission_2",
+                                                                               "msg":  "他、%s件のサマーミッションをクリア！"
+                                                                           },
+                                                    "retire_replicard_common_1":  {
+                                                                                      "msgid":  "retire_replicard_common_1",
+                                                                                      "msg":  "\u003cbr\u003e\u003cbr\u003e未クリアクエストのため、\u003cbr\u003eAAP%sが返却されました。\u003cbr\u003e\u003cbr\u003eAAP: %s→\u003cspan class=\u0027txt-after-ap\u0027\u003e%s\u003c/span\u003e"
+                                                                                  },
+                                                    "campaign_mission_beginner_1":  {
+                                                                                        "msgid":  "campaign_mission_beginner_1",
+                                                                                        "msg":  "新米騎空士応援キャンペーン"
+                                                                                    },
+                                                    "campaign_mission_beginner_2":  {
+                                                                                        "msgid":  "campaign_mission_beginner_2",
+                                                                                        "msg":  "他、%s件の新米ミッションをクリア！"
+                                                                                    },
+                                                    "campaign_mission_beginner_3":  {
+                                                                                        "msgid":  "campaign_mission_beginner_3",
+                                                                                        "msg":  "新米ミッションを達成！"
+                                                                                    },
+                                                    "campaign_mission_winter_1":  {
+                                                                                      "msgid":  "campaign_mission_winter_1",
+                                                                                      "msg":  "ウィンターキャンペーン"
+                                                                                  },
+                                                    "campaign_mission_winter_2":  {
+                                                                                      "msgid":  "campaign_mission_winter_2",
+                                                                                      "msg":  "他、%s件のウィンターミッションをクリア！"
+                                                                                  },
+                                                    "campaign_mission_winter_3":  {
+                                                                                      "msgid":  "campaign_mission_winter_3",
+                                                                                      "msg":  "ウィンターミッションを達成！"
+                                                                                  },
+                                                    "pop_button_close":  {
+                                                                             "msgid":  "pop_button_close",
+                                                                             "msg":  "閉じる"
+                                                                         },
+                                                    "pop_captcha_empty":  {
+                                                                              "msgid":  "pop_captcha_empty",
+                                                                              "msg":  "1文字以上入力してください"
+                                                                          },
+                                                    "pop_captcha_incorrect":  {
+                                                                                  "msgid":  "pop_captcha_incorrect",
+                                                                                  "msg":  "もう一度入力してください\u003cbr\u003e読み取りづらい場合は一度送信してください"
+                                                                              },
+                                                    "weapon_1_type_label":  {
+                                                                                "msgid":  "weapon_1_type_label",
+                                                                                "msg":  "剣"
+                                                                            },
+                                                    "weapon_2_type_label":  {
+                                                                                "msgid":  "weapon_2_type_label",
+                                                                                "msg":  "短剣"
+                                                                            },
+                                                    "weapon_3_type_label":  {
+                                                                                "msgid":  "weapon_3_type_label",
+                                                                                "msg":  "槍"
+                                                                            },
+                                                    "weapon_4_type_label":  {
+                                                                                "msgid":  "weapon_4_type_label",
+                                                                                "msg":  "斧"
+                                                                            },
+                                                    "weapon_5_type_label":  {
+                                                                                "msgid":  "weapon_5_type_label",
+                                                                                "msg":  "杖"
+                                                                            },
+                                                    "weapon_6_type_label":  {
+                                                                                "msgid":  "weapon_6_type_label",
+                                                                                "msg":  "銃"
+                                                                            },
+                                                    "weapon_7_type_label":  {
+                                                                                "msgid":  "weapon_7_type_label",
+                                                                                "msg":  "格闘"
+                                                                            },
+                                                    "weapon_8_type_label":  {
+                                                                                "msgid":  "weapon_8_type_label",
+                                                                                "msg":  "弓"
+                                                                            },
+                                                    "weapon_9_type_label":  {
+                                                                                "msgid":  "weapon_9_type_label",
+                                                                                "msg":  "楽器"
+                                                                            },
+                                                    "weapon_10_type_label":  {
+                                                                                 "msgid":  "weapon_10_type_label",
+                                                                                 "msg":  "刀"
+                                                                             },
+                                                    "attribute_1_type_label":  {
+                                                                                   "msgid":  "attribute_1_type_label",
+                                                                                   "msg":  "火"
+                                                                               },
+                                                    "attribute_2_type_label":  {
+                                                                                   "msgid":  "attribute_2_type_label",
+                                                                                   "msg":  "水"
+                                                                               },
+                                                    "attribute_3_type_label":  {
+                                                                                   "msgid":  "attribute_3_type_label",
+                                                                                   "msg":  "土"
+                                                                               },
+                                                    "attribute_4_type_label":  {
+                                                                                   "msgid":  "attribute_4_type_label",
+                                                                                   "msg":  "風"
+                                                                               },
+                                                    "attribute_5_type_label":  {
+                                                                                   "msgid":  "attribute_5_type_label",
+                                                                                   "msg":  "光"
+                                                                               },
+                                                    "attribute_6_type_label":  {
+                                                                                   "msgid":  "attribute_6_type_label",
+                                                                                   "msg":  "闇"
+                                                                               },
+                                                    "attribute_0_type_name":  {
+                                                                                  "msgid":  "attribute_0_type_name",
+                                                                                  "msg":  "無属性"
+                                                                              },
+                                                    "attribute_1_type_name":  {
+                                                                                  "msgid":  "attribute_1_type_name",
+                                                                                  "msg":  "火属性"
+                                                                              },
+                                                    "attribute_2_type_name":  {
+                                                                                  "msgid":  "attribute_2_type_name",
+                                                                                  "msg":  "水属性"
+                                                                              },
+                                                    "attribute_3_type_name":  {
+                                                                                  "msgid":  "attribute_3_type_name",
+                                                                                  "msg":  "土属性"
+                                                                              },
+                                                    "attribute_4_type_name":  {
+                                                                                  "msgid":  "attribute_4_type_name",
+                                                                                  "msg":  "風属性"
+                                                                              },
+                                                    "attribute_5_type_name":  {
+                                                                                  "msgid":  "attribute_5_type_name",
+                                                                                  "msg":  "光属性"
+                                                                              },
+                                                    "attribute_6_type_name":  {
+                                                                                  "msgid":  "attribute_6_type_name",
+                                                                                  "msg":  "闇属性"
+                                                                              },
+                                                    "coaching_grade_1":  {
+                                                                             "msgid":  "coaching_grade_1",
+                                                                             "msg":  "初段"
+                                                                         },
+                                                    "coaching_grade_2":  {
+                                                                             "msgid":  "coaching_grade_2",
+                                                                             "msg":  "二段"
+                                                                         },
+                                                    "coaching_grade_3":  {
+                                                                             "msgid":  "coaching_grade_3",
+                                                                             "msg":  "三段"
+                                                                         },
+                                                    "coaching_grade_4":  {
+                                                                             "msgid":  "coaching_grade_4",
+                                                                             "msg":  "四段"
+                                                                         },
+                                                    "coaching_grade_5":  {
+                                                                             "msgid":  "coaching_grade_5",
+                                                                             "msg":  "五段"
+                                                                         },
+                                                    "coaching_grade_6":  {
+                                                                             "msgid":  "coaching_grade_6",
+                                                                             "msg":  "六段"
+                                                                         },
+                                                    "coaching_grade_7":  {
+                                                                             "msgid":  "coaching_grade_7",
+                                                                             "msg":  "七段"
+                                                                         },
+                                                    "coaching_grade_8":  {
+                                                                             "msgid":  "coaching_grade_8",
+                                                                             "msg":  "初伝"
+                                                                         },
+                                                    "coaching_grade_9":  {
+                                                                             "msgid":  "coaching_grade_9",
+                                                                             "msg":  "中伝"
+                                                                         },
+                                                    "coaching_grade_10":  {
+                                                                              "msgid":  "coaching_grade_10",
+                                                                              "msg":  "上伝"
+                                                                          },
+                                                    "pop_title_event_card_hint":  {
+                                                                                      "msgid":  "pop_title_event_card_hint",
+                                                                                      "msg":  "カード×ト×ハント"
+                                                                                  },
+                                                    "pop_title_event_card_get":  {
+                                                                                     "msgid":  "pop_title_event_card_get",
+                                                                                     "msg":  "カード獲得"
+                                                                                 },
+                                                    "pop_title_event_card_complete":  {
+                                                                                          "msgid":  "pop_title_event_card_complete",
+                                                                                          "msg":  "カードコンプリート"
+                                                                                      },
+                                                    "pop_btn_ok_event_card":  {
+                                                                                  "msgid":  "pop_btn_ok_event_card",
+                                                                                  "msg":  "カード×ト×ハントへ"
+                                                                              }
+                                                },
+                                    "result_data":  {
+                                                        "is_success":  false,
+                                                        "is_first_tutorial_result":  false,
+                                                        "is_second_tutorial_result":  false,
+                                                        "dungeon_id":  1,
+                                                        "reward_list":  [
+                                                                            {
+                                                                                "item_kind":  "17",
+                                                                                "item_id":  "20402",
+                                                                                "item_num":  "1"
+                                                                            },
+                                                                            {
+                                                                                "item_kind":  "75",
+                                                                                "item_id":  "1",
+                                                                                "item_num":  "2",
+                                                                                "rarity_reward_name":  "",
+                                                                                "rarity_reward_image":  ""
+                                                                            },
+                                                                            {
+                                                                                "item_kind":  "75",
+                                                                                "item_id":  "2",
+                                                                                "item_num":  "2",
+                                                                                "rarity_reward_name":  "",
+                                                                                "rarity_reward_image":  ""
+                                                                            }
+                                                                        ],
+                                                        "blessing_upgrade_point_info":  {
+                                                                                            "before":  22650,
+                                                                                            "after":  23150,
+                                                                                            "is_max":  false
+                                                                                        },
+                                                        "arcarum3_point_info":  {
+                                                                                    "before":  7530,
+                                                                                    "after":  7630,
+                                                                                    "is_max":  false
+                                                                                },
+                                                        "explore_level_info":  {
+                                                                                   "explore_exp":  50,
+                                                                                   "before_explore_level":  21,
+                                                                                   "before_explore_exp_width":  23,
+                                                                                   "after_explore_level":  21,
+                                                                                   "after_explore_exp_width":  36.8,
+                                                                                   "max_explore_level":  100,
+                                                                                   "reward_list":  [
+
+                                                                                                   ]
+                                                                               }
+                                                    },
+                                    "bgm":  "364_solomonis_map1_full.mp3",
+                                    "got_title_list":  [
+
+                                                       ],
+                                    "anenounce":  null,
+                                    "force_process_ids":  [
+
+                                                          ]
+                                },
+                     "display_list":  {
+                                          "138_10":  {
+                                                         "id":  16094058,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "138",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361309",
+                                                         "updated_at":  "1775361309",
+                                                         "deleted_at":  "0",
+                                                         "image":  "138",
+                                                         "seq_id":  "110819",
+                                                         "name":  "オメガユニット",
+                                                         "name_en":  "Ultima Unit",
+                                                         "comment":  "幾多の賢人より膨大な叡智が籠められた不思議な小片",
+                                                         "comment_en":  "A cryptic fragment infused with the vast wisdom of countless sages.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「神撃、究極の竜ＨＬ」やトレジャーショップにて栄誉の輝きと交換することで手に入ります。",
+                                                         "evo_comment_en":  "Get from Empyreal Ascension (Impossible) or at the shop in exchange for prestige pendants.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "22"
+                                                     },
+                                          "215_10":  {
+                                                         "id":  16094079,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "215",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361456",
+                                                         "updated_at":  "1775361456",
+                                                         "deleted_at":  "0",
+                                                         "image":  "215",
+                                                         "seq_id":  "800032",
+                                                         "name":  "刻の流砂",
+                                                         "name_en":  "Eternity Sand",
+                                                         "comment":  "純白の砂が標すは果てなき原始、終なき黄昏。森羅の枷から解き放たれ、ただ滔々と流れ続ける。",
+                                                         "comment_en":  "The pure white sand contained within this vessel is a paragon of time unending. Freed from the shackles of temporality, the granules continue to shift back and forth for eternity.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "6"
+                                                                           ],
+                                                         "evo_comment":  "",
+                                                         "evo_comment_en":  "",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "10"
+                                                     },
+                                          "555_10":  {
+                                                         "id":  16094061,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "555",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361354",
+                                                         "updated_at":  "1775361354",
+                                                         "deleted_at":  "0",
+                                                         "image":  "555",
+                                                         "seq_id":  "110880",
+                                                         "name":  "漆黒の棘翅",
+                                                         "name_en":  "Abyssal Wing",
+                                                         "comment":  "裂け、刻め、貫け、穿て。不遜なるもの、その悉く。",
+                                                         "comment_en":  "Rend those who fail to revere you. Tear their flesh and bones asunder. Impale their lifeless husks as an example to others.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「バース・オブ・ニューキング」で手に入ります",
+                                                         "evo_comment_en":  "Get from Long Live the King.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "13"
+                                                     },
+                                          "570_10":  {
+                                                         "id":  16094063,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "570",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361357",
+                                                         "updated_at":  "1775361357",
+                                                         "deleted_at":  "0",
+                                                         "image":  "570",
+                                                         "seq_id":  "110887",
+                                                         "name":  "狡知の魔角",
+                                                         "name_en":  "Cunning Devil\u0027s Horn",
+                                                         "comment":  "果て無き破壊衝動を取り込んだ狡知の角の欠片",
+                                                         "comment_en":  "A piece from a devil\u0027s horn that contains an infinite lust for destruction.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「狡知の堕天司」で手に入ります",
+                                                         "evo_comment_en":  "Get from The Fallen Angel of Cunning.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "6"
+                                                     },
+                                          "572_10":  {
+                                                         "id":  16094067,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "572",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361374",
+                                                         "updated_at":  "1775361374",
+                                                         "deleted_at":  "0",
+                                                         "image":  "572",
+                                                         "seq_id":  "110888",
+                                                         "name":  "アルテマメモリ",
+                                                         "name_en":  "Ultimate Memory",
+                                                         "comment":  "膨大な叡知が記録されているが未だごく一部しか解明することができていない不思議な物体",
+                                                         "comment_en":  "A mysterious object said to hold vast stores of knowledge, of which only a fraction has been deciphered so far.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「神撃せし蒼き究極の竜」で手に入ります",
+                                                         "evo_comment_en":  "Get from Rage of Super Ultimate Bahamut.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "59"
+                                                     },
+                                          "574_10":  {
+                                                         "id":  16318766,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "574",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1782620023",
+                                                         "updated_at":  "1782620023",
+                                                         "deleted_at":  "0",
+                                                         "image":  "574",
+                                                         "seq_id":  "110846",
+                                                         "name":  "ホルスのアニマ",
+                                                         "name_en":  "Horus Anima",
+                                                         "comment":  "ホルスの力の結晶",
+                                                         "comment_en":  "An orb that possesses the power of Horus.",
+                                                         "location_id":  "",
+                                                         "rarity":  "3",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「ホルスＨＬ」で手に入ります",
+                                                         "evo_comment_en":  "Get from Horus (Impossible).",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "58"
+                                                     },
+                                          "592_10":  {
+                                                         "id":  16094068,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "592",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361378",
+                                                         "updated_at":  "1775361378",
+                                                         "deleted_at":  "0",
+                                                         "image":  "592",
+                                                         "seq_id":  "110895",
+                                                         "name":  "極理の結晶",
+                                                         "name_en":  "Provenance Crystal",
+                                                         "comment":  "朱の楔、碧の楔、金の楔、翠の楔、白の楔、黒の楔、其は釣り合いて空の理となる",
+                                                         "comment_en":  "Vermillion, Azure, Gold, Emerald, White, and Black—the six wedges act in equilibrium to form the pillars of the world.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「天元たる六色の理」で手に入ります",
+                                                         "evo_comment_en":  "Get from Hexachromatic Hierarch.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "16"
+                                                     },
+                                          "593_10":  {
+                                                         "id":  16094069,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "593",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361382",
+                                                         "updated_at":  "1775361382",
+                                                         "deleted_at":  "0",
+                                                         "image":  "593",
+                                                         "seq_id":  "110896",
+                                                         "name":  "終末を齎す黒羽",
+                                                         "name_en":  "Apocalyptic Black Feather",
+                                                         "comment":  "ルシファーの黒翼から抜け落ちた、絶大なる力を纏ったおぞましくも美しい羽根",
+                                                         "comment_en":  "A dreadful yet gorgeous feather containing tremendous power, shed by Lucilius.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「ダーク・ラプチャー・ゼロ」で手に入ります",
+                                                         "evo_comment_en":  "Get from Dark Rapture Zero.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "34"
+                                                     },
+                                          "613_10":  {
+                                                         "id":  16094070,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "613",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361391",
+                                                         "updated_at":  "1775361391",
+                                                         "deleted_at":  "0",
+                                                         "image":  "613",
+                                                         "seq_id":  "110894",
+                                                         "name":  "武極の指南書",
+                                                         "name_en":  "Manual of Martial Mastery",
+                                                         "comment":  "あらゆる武器の扱いに長けた熟練の騎士が執筆したと言われる書物。まだ見ぬ島を目指す騎空士たちに向けた、武芸の心得が書き綴られている。",
+                                                         "comment_en":  "A manual written by a knight said to have mastered every blade. It contains martial wisdom for skyfarers who would dare to venture into the vast unknown.",
+                                                         "location_id":  "",
+                                                         "rarity":  "3",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「武極の試練」で手に入ります",
+                                                         "evo_comment_en":  "Get from Martial Mastery Trial.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "269"
+                                                     },
+                                          "615_10":  {
+                                                         "id":  16094071,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "615",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361394",
+                                                         "updated_at":  "1775361394",
+                                                         "deleted_at":  "0",
+                                                         "image":  "615",
+                                                         "seq_id":  "110894",
+                                                         "name":  "魔星の指南書",
+                                                         "name_en":  "Manual of Esoteric Mastery",
+                                                         "comment":  "あらゆる魔法の扱いに長けた叡智の魔女が執筆したと言われる書物。まだ見ぬ島を目指す騎空士たちに向けた、魔導の心得が書き綴られている。",
+                                                         "comment_en":  "A manual written by a witch said to have mastered every spell. It contains esoteric wisdom for skyfarers who would dare to venture into the vast unknown.",
+                                                         "location_id":  "",
+                                                         "rarity":  "3",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「魔星の試練」で手に入ります",
+                                                         "evo_comment_en":  "Get from Esoteric Mastery Trial.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "176"
+                                                     },
+                                          "617_10":  {
+                                                         "id":  16094072,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "617",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361399",
+                                                         "updated_at":  "1775361399",
+                                                         "deleted_at":  "0",
+                                                         "image":  "617",
+                                                         "seq_id":  "110894",
+                                                         "name":  "神匠の指南書",
+                                                         "name_en":  "Manual of Virtuosic Mastery",
+                                                         "comment":  "あらゆる得物の扱いに長けた老練の曲芸師が執筆したと言われる書物。まだ見ぬ島を目指す騎空士たちに向けた、技芸の心得が書き綴られている。",
+                                                         "comment_en":  "A manual written by an acrobat said to have mastered every performing art. It contains wisdom of the arts for skyfarers who would dare to venture into the vast unknown.",
+                                                         "location_id":  "",
+                                                         "rarity":  "3",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「神匠の試練」で手に入ります",
+                                                         "evo_comment_en":  "Get from Virtuosic Mastery Trial.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "62"
+                                                     },
+                                          "619_10":  {
+                                                         "id":  16094075,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "619",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361423",
+                                                         "updated_at":  "1775361423",
+                                                         "deleted_at":  "0",
+                                                         "image":  "619",
+                                                         "seq_id":  "110910",
+                                                         "name":  "ヴェルサシアの角",
+                                                         "name_en":  "Horn of Versusia",
+                                                         "comment":  "全てを破壊する力を秘めた、ヴェルサシア・ジェネシスの角",
+                                                         "comment_en":  "A horn from the head of Versusia Genesis which holds the power to destroy all.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「顕現せし破壊の化身」で手に入ります",
+                                                         "evo_comment_en":  "Get from Destruction Incarnate.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "358"
+                                                     },
+                                          "620_10":  {
+                                                         "id":  16094076,
+                                                         "user_id":  "0",
+                                                         "item_kind_id":  "10",
+                                                         "item_id":  "620",
+                                                         "registration_number":  0,
+                                                         "created_at":  "1775361427",
+                                                         "updated_at":  "1775361427",
+                                                         "deleted_at":  "0",
+                                                         "image":  "620",
+                                                         "seq_id":  "110911",
+                                                         "name":  "輪廻の雷炎",
+                                                         "name_en":  "Cyclic Thunderflame",
+                                                         "comment":  "黒雷が全てを破壊し、蒼き炎は再生を齎す。空の世界の進化を促す力の小片",
+                                                         "comment_en":  "Black lightning destroys all, while blue flame brings forth rebirth. A fragment of power that drives the Sky Realm\u0027s evolution.",
+                                                         "location_id":  "",
+                                                         "rarity":  "4",
+                                                         "category_type":  [
+                                                                               "0"
+                                                                           ],
+                                                         "evo_comment":  "マルチバトル「顕現せし破壊の化身」で手に入ります",
+                                                         "evo_comment_en":  "Get from Destruction Incarnate.",
+                                                         "open_week":  "",
+                                                         "sell_flag":  "",
+                                                         "price":  "",
+                                                         "disable":  "",
+                                                         "range":  "",
+                                                         "article_kind":  "",
+                                                         "amount":  "",
+                                                         "unique_article_id":  "",
+                                                         "unit":  "",
+                                                         "unit_en":  "",
+                                                         "start_date":  "",
+                                                         "number":  "88"
+                                                     }
+                                      }
+                 }
+}

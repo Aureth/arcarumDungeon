@@ -1,0 +1,10 @@
+{
+    "source":  "fkc.har",
+    "note":  "No dungeon_shop_lineup network responses in this HAR. The string only appears inside bundled JS (getShopItemLineup). No game.granbluefantasy.jp shop API URLs were captured. item_list empty.",
+    "responses":  [
+
+                  ],
+    "item_list":  [
+
+                  ]
+}
