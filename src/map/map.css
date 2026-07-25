@@ -16,7 +16,8 @@
   user-select: none;
 }
 
-.arcarum-map-root.is-panning {
+.arcarum-map-root.is-panning,
+.arcarum-map-root.is-panning .map-node {
   cursor: grabbing;
 }
 

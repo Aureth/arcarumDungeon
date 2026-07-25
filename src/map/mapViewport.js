@@ -5,6 +5,7 @@
 
 const MIN_SCALE = 0.5
 const MAX_SCALE = 4
+const PAN_START_THRESHOLD_PX = 3
 export const ZOOM_STEP = 1.15
 
 /**
@@ -60,10 +61,16 @@ function clamp(value, min, max) {
  */
 export function attachMapViewport(host, svg, baseView, labelEl) {
   const state = getState(host, baseView)
-  let dragging = false
+  /** @type {number | null} */
+  let activePointerId = null
+  let panning = false
+  let startX = 0
+  let startY = 0
   let lastX = 0
   let lastY = 0
-  let moved = false
+  let suppressNextClick = false
+  /** @type {number | null} */
+  let suppressClickTimer = null
 
   function viewSize() {
     return {
@@ -134,30 +141,69 @@ export function attachMapViewport(host, svg, baseView, labelEl) {
     zoomAt(state.scale * factor, e.clientX, e.clientY)
   }
 
+  function clearClickSuppression() {
+    suppressNextClick = false
+    if (suppressClickTimer != null) {
+      window.clearTimeout(suppressClickTimer)
+      suppressClickTimer = null
+    }
+  }
+
+  function armClickSuppression() {
+    clearClickSuppression()
+    suppressNextClick = true
+    // pointerup 后通常立即派发 click；兜底清理避免异常流程吞掉后续点击。
+    suppressClickTimer = window.setTimeout(clearClickSuppression, 250)
+  }
+
+  /** @param {MouseEvent} e */
+  function onClickCapture(e) {
+    if (!suppressNextClick) return
+    e.stopPropagation()
+    e.preventDefault()
+    clearClickSuppression()
+  }
+
   /** @param {PointerEvent} e */
   function onPointerDown(e) {
     if (e.button !== 0) return
     if (e.target instanceof Element && e.target.closest('.map-zoom-controls')) {
       return
     }
-    // 点在节点上时不启动拖拽，避免微移吞掉 click（路径规划依赖节点点击）
-    if (e.target instanceof Element && e.target.closest('.map-node')) {
-      return
-    }
-    dragging = true
-    moved = false
-    lastX = e.clientX
-    lastY = e.clientY
-    host.setPointerCapture(e.pointerId)
-    host.classList.add('is-panning')
+    if (activePointerId != null) return
+
+    clearClickSuppression()
+    activePointerId = e.pointerId
+    panning = false
+    startX = lastX = e.clientX
+    startY = lastY = e.clientY
   }
 
   /** @param {PointerEvent} e */
   function onPointerMove(e) {
-    if (!dragging) return
+    if (activePointerId !== e.pointerId) return
+    if ((e.buttons & 1) === 0) {
+      finishPointer(e, false)
+      return
+    }
+
+    if (!panning) {
+      const totalDx = e.clientX - startX
+      const totalDy = e.clientY - startY
+      if (
+        totalDx * totalDx + totalDy * totalDy <
+        PAN_START_THRESHOLD_PX * PAN_START_THRESHOLD_PX
+      ) {
+        return
+      }
+      panning = true
+      host.setPointerCapture(e.pointerId)
+      host.classList.add('is-panning')
+    }
+
+    e.preventDefault()
     const dx = e.clientX - lastX
     const dy = e.clientY - lastY
-    if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true
     lastX = e.clientX
     lastY = e.clientY
 
@@ -170,31 +216,48 @@ export function attachMapViewport(host, svg, baseView, labelEl) {
     }
   }
 
-  /** @param {PointerEvent} e */
-  function onPointerUp(e) {
-    if (!dragging) return
-    dragging = false
+  /**
+   * @param {PointerEvent} e
+   * @param {boolean} mayEmitClick
+   */
+  function finishPointer(e, mayEmitClick) {
+    if (activePointerId !== e.pointerId) return
+    const didPan = panning
+    activePointerId = null
+    panning = false
     host.classList.remove('is-panning')
     try {
-      host.releasePointerCapture(e.pointerId)
+      if (host.hasPointerCapture(e.pointerId)) {
+        host.releasePointerCapture(e.pointerId)
+      }
     } catch {
       /* already released */
     }
-    if (moved) {
-      const swallow = (ev) => {
-        ev.stopPropagation()
-        ev.preventDefault()
-        host.removeEventListener('click', swallow, true)
-      }
-      host.addEventListener('click', swallow, true)
-    }
+    if (didPan && mayEmitClick) armClickSuppression()
+  }
+
+  /** @param {PointerEvent} e */
+  function onPointerUp(e) {
+    finishPointer(e, true)
+  }
+
+  /** @param {PointerEvent} e */
+  function onPointerCancel(e) {
+    finishPointer(e, false)
+  }
+
+  /** @param {PointerEvent} e */
+  function onPointerLeave(e) {
+    if (!panning) finishPointer(e, false)
   }
 
   host.addEventListener('wheel', onWheel, { passive: false })
+  host.addEventListener('click', onClickCapture, true)
   host.addEventListener('pointerdown', onPointerDown)
   host.addEventListener('pointermove', onPointerMove)
   host.addEventListener('pointerup', onPointerUp)
-  host.addEventListener('pointercancel', onPointerUp)
+  host.addEventListener('pointercancel', onPointerCancel)
+  host.addEventListener('pointerleave', onPointerLeave)
 
   apply()
 
@@ -203,10 +266,13 @@ export function attachMapViewport(host, svg, baseView, labelEl) {
     reset,
     destroy() {
       host.removeEventListener('wheel', onWheel)
+      host.removeEventListener('click', onClickCapture, true)
       host.removeEventListener('pointerdown', onPointerDown)
       host.removeEventListener('pointermove', onPointerMove)
       host.removeEventListener('pointerup', onPointerUp)
-      host.removeEventListener('pointercancel', onPointerUp)
+      host.removeEventListener('pointercancel', onPointerCancel)
+      host.removeEventListener('pointerleave', onPointerLeave)
+      clearClickSuppression()
       host.classList.remove('is-panning')
     },
   }
