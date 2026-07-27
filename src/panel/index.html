@@ -191,14 +191,16 @@
           <div class="panel">
             <h2>编队</h2>
             <p class="page-note">
-              数据来自 <code>party_status</code>（触发场景多，被动监听即可）。当前仅展示 HP；角色立绘稍后接入。
+              数据来自 <code>party_status</code>（触发场景多，被动监听即可）。头像由响应中的
+              <code>image_id</code> 匹配游戏图片资源；特殊事件新成员会先显示，HP
+              在下一次完整状态响应后补齐。
             </p>
             <div id="party-body" class="page-body muted">等待 party_status…</div>
           </div>
           <div class="panel">
             <h2>说明</h2>
             <p class="page-note">
-              每行：当前 HP / 最大 HP。主人公标「主」，其余按队伍序号。
+              每张卡片显示角色位置、当前 HP / 最大 HP 和血量比例；低于 25% 时会以红色提示。
             </p>
           </div>
         </div>

@@ -10,6 +10,8 @@ const KEY_SPELLBOOK_CATALOG = 'spellbookCatalog'
 const KEY_SPELLBOOK_OWNED = 'spellbookOwned'
 /** 本局 party_status 快照（结算时清空） */
 const KEY_PARTY_STATUS = 'partyStatus'
+/** action_type=202 的可加入角色候选（选中后清空） */
+const KEY_PARTY_RECRUIT_CANDIDATES = 'partyRecruitCandidates'
 
 /**
  * @param {unknown} payload
@@ -35,6 +37,7 @@ export async function clearDungeonSession() {
     KEY_SHOP_BY_NODE,
     KEY_SPELLBOOK_OWNED,
     KEY_PARTY_STATUS,
+    KEY_PARTY_RECRUIT_CANDIDATES,
   ])
 }
 
@@ -83,6 +86,29 @@ export async function savePartyStatus(members) {
 export async function loadPartyStatus() {
   const data = await chrome.storage.local.get(KEY_PARTY_STATUS)
   return Array.isArray(data[KEY_PARTY_STATUS]) ? data[KEY_PARTY_STATUS] : []
+}
+
+/**
+ * @param {import('../map/partyModel.js').PartyRecruitCandidate[]} candidates
+ */
+export async function savePartyRecruitCandidates(candidates) {
+  await chrome.storage.local.set({
+    [KEY_PARTY_RECRUIT_CANDIDATES]: candidates,
+  })
+}
+
+/**
+ * @returns {Promise<import('../map/partyModel.js').PartyRecruitCandidate[]>}
+ */
+export async function loadPartyRecruitCandidates() {
+  const data = await chrome.storage.local.get(KEY_PARTY_RECRUIT_CANDIDATES)
+  return Array.isArray(data[KEY_PARTY_RECRUIT_CANDIDATES])
+    ? data[KEY_PARTY_RECRUIT_CANDIDATES]
+    : []
+}
+
+export async function clearPartyRecruitCandidates() {
+  await chrome.storage.local.remove(KEY_PARTY_RECRUIT_CANDIDATES)
 }
 
 /**

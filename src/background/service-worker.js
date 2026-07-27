@@ -1,7 +1,7 @@
 import {
   LISTEN_PAGE_HINT,
   MSG,
-  isDungeonAjaxUrl,
+  isBattleActionApiUrl,
   isDungeonMapApiUrl,
   isDungeonPageUrl,
   isDungeonRestApiUrl,
@@ -10,6 +10,7 @@ import {
   isDungeonShopIndexUrl,
   isDungeonShopRestUrl,
   isListenPageUrl,
+  isObservedAjaxUrl,
   isSpacebookStatusListUrl,
   isPartyStatusUrl,
 } from '../shared/messages.js'
@@ -35,12 +36,21 @@ import {
   parseSpacebookStatusList,
 } from '../map/spellbookModel.js'
 import { SPELLBOOK_CATALOG_SEED } from '../map/spellbookCatalog.seed.js'
-import { parsePartyStatus } from '../map/partyModel.js'
 import {
+  applyBattlePartyHpUpdates,
+  appendPendingPartyRecruit,
+  extractPartyRecruitCandidates,
+  extractPartyRecruitImageId,
+  extractPartyStatusFromEvent,
+  parsePartyStatus,
+} from '../map/partyModel.js'
+import {
+  clearPartyRecruitCandidates,
   clearDungeonSession,
   loadLatestDungeon,
   loadListenTabId,
   loadPanelWindowId,
+  loadPartyRecruitCandidates,
   loadPartyStatus,
   loadShopByNode,
   loadSpellbookCatalog,
@@ -48,6 +58,7 @@ import {
   saveLatestDungeon,
   saveListenTabId,
   savePanelWindowId,
+  savePartyRecruitCandidates,
   savePartyStatus,
   saveShopByNode,
   saveSpellbookCatalog,
@@ -190,14 +201,15 @@ async function ingestShopAjax(url, payload) {
 }
 
 /**
- * party_status：只更新编队快照，不改地图
+ * 保存并通知面板覆盖编队快照。
+ *
  * @param {string} url
- * @param {unknown} payload
+ * @param {import('../map/partyModel.js').PartyMember[]} members
+ * @param {'party_status' | 'event_party_status' | 'event_recruit' | 'battle_action'} source
  */
-async function ingestPartyStatusAjax(url, payload) {
-  const members = parsePartyStatus(payload)
+async function publishPartyStatus(url, members, source) {
   await savePartyStatus(members)
-  console.debug('[arcarum] party_status', members.length, url)
+  console.debug('[arcarum] party status', source, members.length, url)
   try {
     await chrome.runtime.sendMessage({
       type: MSG.PARTY_STATUS_UPDATED,
@@ -206,6 +218,67 @@ async function ingestPartyStatusAjax(url, payload) {
   } catch {
     // panel may be closed
   }
+}
+
+/**
+ * party_status：只更新编队快照，不改地图。
+ *
+ * @param {string} url
+ * @param {unknown} payload
+ */
+async function ingestPartyStatusAjax(url, payload) {
+  await publishPartyStatus(url, parsePartyStatus(payload), 'party_status')
+}
+
+/**
+ * 战斗行动：合并已确认属于玩家角色的动作后 HP。
+ *
+ * @param {string} url
+ * @param {unknown} payload
+ */
+async function ingestBattlePartyStatusAjax(url, payload) {
+  const current = await loadPartyStatus()
+  const next = applyBattlePartyHpUpdates(current, payload)
+  if (next === current) return
+  await publishPartyStatus(url, next, 'battle_action')
+}
+
+/**
+ * 地城事件 action_type=300/301：采用 after_party_status 更新编队快照。
+ *
+ * @param {string} url
+ * @param {unknown} payload
+ */
+async function ingestPartyStatusEventAjax(url, payload) {
+  const members = extractPartyStatusFromEvent(payload)
+  if (members == null) return
+  await publishPartyStatus(url, members, 'event_party_status')
+}
+
+/**
+ * 招募事件：action_type=202 保存候选；formation_voice 标识最终加入者。
+ * 部分事件只返回 formation_voice，此时也先追加无 HP / user_npc_id 的待同步成员。
+ * 招募确认响应不含 HP，先追加待同步角色，后续完整 party_status 再覆盖。
+ *
+ * @param {string} url
+ * @param {unknown} payload
+ */
+async function ingestPartyRecruitEventAjax(url, payload) {
+  let candidates = extractPartyRecruitCandidates(payload)
+  if (candidates != null) {
+    await savePartyRecruitCandidates(candidates)
+    console.debug('[arcarum] party recruit candidates', candidates.length, url)
+  }
+
+  const imageId = extractPartyRecruitImageId(payload)
+  if (!imageId) return
+  if (candidates == null) candidates = await loadPartyRecruitCandidates()
+
+  const current = await loadPartyStatus()
+  const next = appendPendingPartyRecruit(current, imageId, candidates)
+  await clearPartyRecruitCandidates()
+  if (next.length === current.length) return
+  await publishPartyStatus(url, next, 'event_recruit')
 }
 
 /**
@@ -233,7 +306,7 @@ async function endDungeonSession(reason, url = '') {
  * @param {unknown} [requestData]
  */
 async function ingestDungeonAjax(url, responseData, requestData = null) {
-  if (!isDungeonAjaxUrl(url)) return
+  if (!isObservedAjaxUrl(url)) return
 
   let payload = responseData
   if (typeof payload === 'string') {
@@ -245,6 +318,11 @@ async function ingestDungeonAjax(url, responseData, requestData = null) {
     }
   }
   if (!payload || typeof payload !== 'object') return
+
+  if (isBattleActionApiUrl(url)) {
+    await ingestBattlePartyStatusAjax(url, payload)
+    return
+  }
 
   // 局结束：content/index → redirect，或直接拉结算页
   if (isDungeonResultApiUrl(url)) {
@@ -272,6 +350,11 @@ async function ingestDungeonAjax(url, responseData, requestData = null) {
     await ingestPartyStatusAjax(url, payload)
     return
   }
+
+  // 回复/扣血事件可在 action_type=300/301 内直接更新 HP。
+  // 独立于地图合并，确保尚无 content/index 快照时也不会漏掉。
+  await ingestPartyStatusEventAjax(url, payload)
+  await ingestPartyRecruitEventAjax(url, payload)
 
   let req = requestData
   if (typeof req === 'string') {

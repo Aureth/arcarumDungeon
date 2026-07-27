@@ -56,7 +56,7 @@
  * action_scenario_list 条目中与地图相关的字段（已确认子集）
  * @typedef {object} MapActionScenario
  * @property {number} [scenario_type]
- * @property {number} [action_type]  7=按 delete_node_ids 清事件；11=改写 special_incident_id
+ * @property {number} [action_type]  7=按 delete_node_ids 清事件；11=改写 special_incident_id；202=招募候选；300/301=编队回复/扣血（后两类由 partyModel 处理）
  * @property {number[]} [delete_node_ids]
  * @property {number} [node_id]
  * @property {number} [special_incident_id]
