@@ -12,6 +12,7 @@ import {
   mergeSpellbookCatalog,
   normalizeSpellbookDef,
   parsePartyStatus,
+  partyPortraitUrl,
   renderDungeonMap,
   renderNodeDetail,
   renderNodeTypeList,
@@ -179,16 +180,91 @@ function renderPartyPanel() {
     return
   }
   partyBodyEl.className = 'page-body'
-  const rows = partyMembers
+  const cards = partyMembers
     .map((m) => {
-      const label = m.isPc ? '主' : String(m.slot + 1)
-      return `<li class="party-hp-row">
-        <span class="party-slot">${escapeHtml(label)}</span>
-        <span class="party-hp-nums">${m.hp} / ${m.maxHp}</span>
+      const position = m.slot + 1
+      const hasHp =
+        m.hp != null &&
+        m.maxHp != null &&
+        Number.isFinite(Number(m.hp)) &&
+        Number.isFinite(Number(m.maxHp))
+      const hp = hasHp ? Number(m.hp) : null
+      const maxHp = hasHp ? Number(m.maxHp) : null
+      const label = m.pending
+        ? '新成员'
+        : m.isPc
+          ? '主角'
+          : `${position}号位`
+      const portrait = partyPortraitUrl(m)
+      const hpPercent =
+        hasHp && maxHp > 0
+          ? Math.max(0, Math.min(100, Math.round((hp / maxHp) * 100)))
+          : 0
+      const hpState =
+        !hasHp
+          ? 'is-pending'
+          : hp <= 0
+            ? 'is-dead'
+            : hpPercent <= 25
+              ? 'is-low-hp'
+              : ''
+      const statusHtml = hasHp
+        ? `<div class="party-hp-line">
+            <span class="party-hp-label">HP</span>
+            <strong class="party-hp-current">${hp}</strong>
+            <span class="party-hp-max">/ ${maxHp}</span>
+          </div>
+          <div
+            class="party-hp-track"
+            role="meter"
+            aria-label="${escapeHtml(label)} HP"
+            aria-valuemin="0"
+            aria-valuemax="${maxHp}"
+            aria-valuenow="${hp}"
+          >
+            <span class="party-hp-fill" style="width: ${hpPercent}%"></span>
+          </div>
+          <p class="party-hp-percent">${hpPercent}%</p>`
+        : `<div class="party-hp-line">
+            <span class="party-hp-label">HP</span>
+            <strong class="party-hp-pending">待同步</strong>
+          </div>
+          <div class="party-hp-track is-pending" aria-hidden="true">
+            <span class="party-hp-fill"></span>
+          </div>
+          <p class="party-hp-percent is-pending">等待 party_status</p>`
+      const portraitHtml = portrait
+        ? `<img
+            class="party-portrait"
+            src="${escapeHtml(portrait)}"
+            alt="${escapeHtml(label)}头像"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />`
+        : ''
+      return `<li class="party-member-card ${hpState}">
+        <div class="party-portrait-frame">
+          ${portraitHtml}
+          <span class="party-portrait-fallback" aria-hidden="true">角色 ${position}</span>
+          <span class="party-position">${escapeHtml(label)}</span>
+        </div>
+        <div class="party-member-status">
+          ${statusHtml}
+        </div>
       </li>`
     })
     .join('')
-  partyBodyEl.innerHTML = `<ul class="party-hp-list">${rows}</ul>`
+  partyBodyEl.innerHTML = `<ul class="party-member-list">${cards}</ul>`
+
+  for (const image of partyBodyEl.querySelectorAll('.party-portrait')) {
+    image.addEventListener(
+      'error',
+      () => {
+        image.classList.add('is-missing')
+      },
+      { once: true },
+    )
+  }
 }
 
 /**

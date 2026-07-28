@@ -80,6 +80,13 @@ export const DUNGEON_SHOP_REST_URL_RE =
   /\/rest\/arcarum3\/dungeon\/(dungeon_shop_lineup\/\d+|purchase_dungeon_shop_item|finish_dungeon_shop)\b/i
 
 /**
+ * 战斗行动结果。仅被动读取已发生战斗的响应，用于同步地城队伍 HP。
+ * 路径与 Chrome-Extension-Tarou 已验证的战斗监听范围对齐。
+ */
+export const BATTLE_ACTION_API_URL_RE =
+  /\/rest\/(?:raid|multiraid)\/(?:normal_attack_result|summon_result|fatal_chain_result|ability_result|group_gauge_action_result|temporary_item_result|event_temporary_item_result|user_recovery)\.json\b/i
+
+/**
  * @param {string} url
  */
 function pathnameOf(url) {
@@ -176,6 +183,13 @@ export function isPartyStatusUrl(url) {
 }
 
 /**
+ * @param {string} url
+ */
+export function isBattleActionApiUrl(url) {
+  return BATTLE_ACTION_API_URL_RE.test(pathnameOf(url))
+}
+
+/**
  * 地图初始包、结算、商店壳/货架、或 move/proceed/finish 等增量接口
  * @param {string} url
  */
@@ -187,6 +201,14 @@ export function isDungeonAjaxUrl(url) {
     isDungeonShopIndexUrl(url) ||
     isDungeonShopRestUrl(url)
   )
+}
+
+/**
+ * 当前被动监听允许转发给 background 的全部接口。
+ * @param {string} url
+ */
+export function isObservedAjaxUrl(url) {
+  return isDungeonAjaxUrl(url) || isBattleActionApiUrl(url)
 }
 
 /**

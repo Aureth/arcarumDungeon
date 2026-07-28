@@ -41,8 +41,10 @@
 
   /** 可启用监听：arcarum3 及子页（与 shared LISTEN_PAGE_URL_RE 对齐） */
   const LISTEN_PAGE_URL_RE = /arcarum3/i
-  /** 粗过滤；精确接口匹配在 background `isDungeonAjaxUrl` */
+  /** 粗过滤；精确接口匹配在 background `isObservedAjaxUrl` */
   const DUNGEON_AJAX_HINT_RE = /arcarum3\/dungeon/i
+  const BATTLE_ACTION_AJAX_HINT_RE =
+    /\/rest\/(?:raid|multiraid)\/(?:normal_attack_result|summon_result|fatal_chain_result|ability_result|group_gauge_action_result|temporary_item_result|event_temporary_item_result|user_recovery)\.json\b/i
 
   /** @returns {boolean} */
   function isContextValid() {
@@ -88,8 +90,11 @@
   /**
    * @param {string} url
    */
-  function isDungeonAjaxUrl(url) {
-    return DUNGEON_AJAX_HINT_RE.test(url)
+  function isObservedAjaxUrl(url) {
+    return (
+      DUNGEON_AJAX_HINT_RE.test(url) ||
+      BATTLE_ACTION_AJAX_HINT_RE.test(url)
+    )
   }
 
   function ensureAjaxBridge() {
@@ -111,7 +116,7 @@
         return
       }
       const url = String(parcel?.url || '')
-      if (!isDungeonAjaxUrl(url)) return
+      if (!isObservedAjaxUrl(url)) return
       try {
         void chrome.runtime
           .sendMessage({

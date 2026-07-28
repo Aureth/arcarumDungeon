@@ -212,13 +212,19 @@ type 10 子类图标命名：`assets/node_icon/10_{suffix}.png`（已知：`tele
 
 | 项 | 结论 |
 |----|------|
-| 接口 | `GET /rest/arcarum3/dungeon/party_status` |
-| 响应 | **数组**；每项一角色 |
-| 触发 | 场景多（含获得导本后）；监听方不区分原因，有响应即覆盖快照 |
-| 已用字段 | `hp`（当前，常为字符串）、`max_hp`（最大） |
-| 已建模待用 | `is_pc`、`user_npc_id`、`image_id`、`attribute`（立绘渲染后续） |
+| 独立接口 | `GET /rest/arcarum3/dungeon/party_status`；响应为角色数组 |
+| 触发场景 | 进入/刷新编队状态及换人后都会触发；监听方不区分原因，每次都按响应数组顺序整体覆盖 |
+| 事件内嵌 | `incident_choose` / `proceed_node_event*` 等响应的 `action_scenario_list`：`action_type=300`=回复、`301`=扣血 |
+| 事件字段 | `before_party_status`=生效前；`after_party_status`=生效后；扣血可带 `is_all_dead` |
+| 合并规则 | 独立接口直接覆盖；事件采用最后一个 300/301 的 `after_party_status` 覆盖 |
+| 招募事件 | `action_type=202` 可给出 `npc_list` 候选；后续响应的 `formation_voice` 文件名标识最终加入角色。部分事件没有候选列表，需直接按语音文件中的 `image_id` 追加待同步成员 |
+| 招募显示 | 确认加入时先以 `image_id` 追加“HP 待同步”角色；下次完整 `party_status` 覆盖为真实顺序和 HP |
+| 已用字段 | `hp`、`max_hp`、`is_pc`、`image_id`；`user_npc_id` / `attribute` 已建模待用 |
+| 头像 | `is_pc=true`：`assets/img/sp/assets/leader/raid_normal/{image_id}.jpg`；否则为 `.../npc/raid_normal/{image_id}.jpg` |
+| 战斗 HP | 被动监听 raid/multiraid 的行动结果；`heal/damage/loop_damage to=player` 与 `attack from=boss` 的 `pos/hp` 表示动作后的队员 HP |
+| 战斗位置 | 优先用 `status.ability[*].pos/src` 对齐完整六人队伍；NPC 战斗头像可能省略皮肤后缀，按 10 位角色 id 匹配 |
 
-面板「编队」Tab：展示 `当前HP / 最大HP`（主人公标「主」）。
+面板「编队」Tab：展示角色头像、位置、`当前HP / 最大HP` 与百分比（低血量提示）。
 
 样本：`samples/fkc-t/03_…party_status.json`、`samples/event-spellbook/07_…`。
 
@@ -260,7 +266,7 @@ type 10 子类图标命名：`assets/node_icon/10_{suffix}.png`（已知：`tele
 | `src/map/mapModel.js` | 地图模型、瘴气、货币 |
 | `src/map/shopModel.js` | 商店货架解析 |
 | `src/map/spellbookModel.js` | 导本解析 / 目录合并 / CSV |
-| `src/map/partyModel.js` | party_status 解析（HP） |
+| `src/map/partyModel.js` | party_status 解析与角色头像 URL |
 | `data/spellbooks.json` | 导本对照库（分析用） |
 | `src/map/dungeonEvents.js` | 增量合并、回合展示 |
 | `src/path/search.js` | 预算收益寻路 |
